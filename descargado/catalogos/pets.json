@@ -1,0 +1,24 @@
+{
+  "pets": [
+    {
+      "name": "dog1",
+      "icon": "images/pets/dog1.svg"
+    },
+    {
+      "name": "dog2",
+      "icon": "images/pets/dog2.svg"
+    },
+    {
+      "name": "dog3",
+      "icon": "images/pets/dog3.svg"
+    },
+    {
+      "name": "panther",
+      "icon": "images/pets/panther.svg"
+    },
+    {
+      "name": "bear",
+      "icon": "images/pets/bear.svg"
+    }
+  ]
+}

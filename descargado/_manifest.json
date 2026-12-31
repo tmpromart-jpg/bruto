@@ -1,0 +1,2484 @@
+{
+  "origen": "https://brute.eternaltwin.org",
+  "pagina_referencia": "https://brute.eternaltwin.org/sdadsa/cell",
+  "ficheros": [
+    {
+      "path": "android-chrome-192x192.png",
+      "url": "https://brute.eternaltwin.org/android-chrome-192x192.png",
+      "bytes": 36468,
+      "sha256": "2a39a3d6467a004199091617b362a3f8bd394682e5b541076a9584591e42a20f"
+    },
+    {
+      "path": "android-chrome-512x512.png",
+      "url": "https://brute.eternaltwin.org/android-chrome-512x512.png",
+      "bytes": 153077,
+      "sha256": "e7c439c0a49230b7ea2af9878ec85148991aeadb4a9acfce2a9c9806ad9cd635"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-destiny.json",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-destiny.json",
+      "bytes": 335,
+      "sha256": "cdba4d8d363ababa7de1c366da70f4964ab8841e2ada3ef42705a57e3baa17b6"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-for-hook.json",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-for-hook.json",
+      "bytes": 1486,
+      "sha256": "f5bc57b75a1e9306c2027a54fe2c0343909cbb15726fa7606fd249cbaa522c06"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-log.json",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-log.json",
+      "bytes": 327,
+      "sha256": "7de4ba1ed84e2b064e32b5ecfb7c73355c244ecd5b05e21d53fee8248608c38a"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-pupils.json",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-pupils.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-ranking.txt",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-ranking.txt",
+      "bytes": 13,
+      "sha256": "2cd3be18b0bd3f4e94f7bb9f510105baaf4f2db1bbd821c1761888a85fac7ade"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-tournament-global.json",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-tournament-global.json",
+      "bytes": 67,
+      "sha256": "26bda5b4873f7e05c4fba61af3c8775b56065ecafcfb569a4fee800163b70ea2"
+    },
+    {
+      "path": "api-ejemplo/sdadsa-tournament-history.json",
+      "url": "https://brute.eternaltwin.org/api-ejemplo/sdadsa-tournament-history.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "url": "https://brute.eternaltwin.org/apple-touch-icon.png",
+      "bytes": 23474,
+      "sha256": "a2f2f72b2fcd7b7a04b68fc0f7ff33516c023e3f6c395d6144bc3781a617f0ce"
+    },
+    {
+      "path": "assets/BarcadeBrawlRegular-Bg3T8Oqh.woff",
+      "url": "https://brute.eternaltwin.org/assets/BarcadeBrawlRegular-Bg3T8Oqh.woff",
+      "bytes": 24156,
+      "sha256": "be42004ce57a8a192437ebbc996cde7819b63094d8bbbb9a196df9077b77f5bf"
+    },
+    {
+      "path": "assets/BarcadeBrawlRegular-CyYFSxMO.ttf",
+      "url": "https://brute.eternaltwin.org/assets/BarcadeBrawlRegular-CyYFSxMO.ttf",
+      "bytes": 153188,
+      "sha256": "fb6747a7cc12f77d84894c43fd7628c96324a9a8bfdb108f37dd5a9aebac1cf0"
+    },
+    {
+      "path": "assets/Blocky-iAo6ufQ-.ttf",
+      "url": "https://brute.eternaltwin.org/assets/Blocky-iAo6ufQ-.ttf",
+      "bytes": 70324,
+      "sha256": "77ae73eff9da35236d99948eaa5db52cd2358829ca639f3adc69cffa7ca0d3cf"
+    },
+    {
+      "path": "assets/Blocky-zB4veSsL.woff",
+      "url": "https://brute.eternaltwin.org/assets/Blocky-zB4veSsL.woff",
+      "bytes": 18904,
+      "sha256": "ed1bc6fbd6027039bf413473a07ca28425f5f774cd650287edecc078aaaae238"
+    },
+    {
+      "path": "assets/Movavi_Grotesque_Black-BwZX7mEa.ttf",
+      "url": "https://brute.eternaltwin.org/assets/Movavi_Grotesque_Black-BwZX7mEa.ttf",
+      "bytes": 176892,
+      "sha256": "74407329c1aea64f9cbd99e0f073571ecf15bbb31506c1903cd0d56aa4a40d14"
+    },
+    {
+      "path": "assets/Movavi_Grotesque_Black-CI03zPRX.woff",
+      "url": "https://brute.eternaltwin.org/assets/Movavi_Grotesque_Black-CI03zPRX.woff",
+      "bytes": 52696,
+      "sha256": "33f50ccdfe990097669ba99dbd3e6aee6917734a3ac356bf767c979b783cbd58"
+    },
+    {
+      "path": "assets/acmesa-I972XgE0.woff",
+      "url": "https://brute.eternaltwin.org/assets/acmesa-I972XgE0.woff",
+      "bytes": 37748,
+      "sha256": "95ee654e5ab1286be4ce4f817657a1a609415489cd4248e63343661995db228c"
+    },
+    {
+      "path": "assets/acmesa-xqH34Q1K.ttf",
+      "url": "https://brute.eternaltwin.org/assets/acmesa-xqH34Q1K.ttf",
+      "bytes": 102376,
+      "sha256": "f3e90b07b85ea4d5bb82ea465565c93cc291a59b79a1f701e89c060e51e573ce"
+    },
+    {
+      "path": "assets/index-CJwF9UbQ.css",
+      "url": "https://brute.eternaltwin.org/assets/index-CJwF9UbQ.css",
+      "bytes": 2926,
+      "sha256": "ba84335029d3be481fa10e1404b8f1bde3ec877a325d5860470562eca5e0e755"
+    },
+    {
+      "path": "assets/index-D6rFkhQ7.js",
+      "url": "https://brute.eternaltwin.org/assets/index-D6rFkhQ7.js",
+      "bytes": 1162348,
+      "sha256": "2f12edc00e146f61db23210ef34c0d8dc58d5649bcf64306bbf42cb16636fd63"
+    },
+    {
+      "path": "assets/labrute-BLPjat5_.ttf",
+      "url": "https://brute.eternaltwin.org/assets/labrute-BLPjat5_.ttf",
+      "bytes": 32896,
+      "sha256": "d1fcc862dc38841239ba94afb64250245bac13e23d358120808c98ef6e31b7e0"
+    },
+    {
+      "path": "assets/labrute-DQaNT0oT.woff",
+      "url": "https://brute.eternaltwin.org/assets/labrute-DQaNT0oT.woff",
+      "bytes": 14540,
+      "sha256": "bc772daa44857c78b633e877f3349812b00fa4937d40880025c4dfb48ccbde2b"
+    },
+    {
+      "path": "assets/rolldown-runtime-CNC7AqOf.js",
+      "url": "https://brute.eternaltwin.org/assets/rolldown-runtime-CNC7AqOf.js",
+      "bytes": 879,
+      "sha256": "d4a36920c7bab6ec97d0bdc5d1233622f28fe010198ca32bcdd80c8cb6b64aae"
+    },
+    {
+      "path": "assets/vendor-Bkfkwo9E.js",
+      "url": "https://brute.eternaltwin.org/assets/vendor-Bkfkwo9E.js",
+      "bytes": 333147,
+      "sha256": "3e88b48400ec0b9896ced95388526743c528c342b8b70e56c36efdaeeb30693f"
+    },
+    {
+      "path": "assets/vendor-ckeditor-CSLSlm3Q.js",
+      "url": "https://brute.eternaltwin.org/assets/vendor-ckeditor-CSLSlm3Q.js",
+      "bytes": 852761,
+      "sha256": "c4b96aaa29d455bc0220e0cdf97bd05b692f7c21f7189ae6c6ad0fcf423fdc85"
+    },
+    {
+      "path": "assets/vendor-ckeditor-D66LXvSz.css",
+      "url": "https://brute.eternaltwin.org/assets/vendor-ckeditor-D66LXvSz.css",
+      "bytes": 217427,
+      "sha256": "7f3eede5bf602aac134bd385d5b155a8c04baade03ac8839f2c152b3a429f4ef"
+    },
+    {
+      "path": "assets/vendor-mui-Ccovq4VA.js",
+      "url": "https://brute.eternaltwin.org/assets/vendor-mui-Ccovq4VA.js",
+      "bytes": 519457,
+      "sha256": "d28c4f80345fe11f15ad74bf43282a0c311503a471974318980e7835f2adc6d1"
+    },
+    {
+      "path": "assets/vendor-pixi-M5j7iKZW.js",
+      "url": "https://brute.eternaltwin.org/assets/vendor-pixi-M5j7iKZW.js",
+      "bytes": 5897267,
+      "sha256": "72c50b30fe59d661174875fdf00797f95d6d47d3a6881bd7beedbb4ca8a3d67b"
+    },
+    {
+      "path": "assets/vendor-react-BycRidC7.js",
+      "url": "https://brute.eternaltwin.org/assets/vendor-react-BycRidC7.js",
+      "bytes": 312853,
+      "sha256": "858b8b1a89e8450b474c4ec563d791c049a34f7d8b61b35529f237f371a229b5"
+    },
+    {
+      "path": "assets/vendor-visx-BnGkNlT0.js",
+      "url": "https://brute.eternaltwin.org/assets/vendor-visx-BnGkNlT0.js",
+      "bytes": 3249,
+      "sha256": "54355b61c9cbefca5a41bc6e662a117a4033e59d5b082426ccc2706b0ee3dd5d"
+    },
+    {
+      "path": "capturas/arena.png",
+      "url": "https://brute.eternaltwin.org/capturas/arena.png",
+      "bytes": 374202,
+      "sha256": "80b5c6100d371be05b2c69afdbef664a31a0e5eefa999f9a5d1ab48bb651512e"
+    },
+    {
+      "path": "capturas/cell-sdadsa.png",
+      "url": "https://brute.eternaltwin.org/capturas/cell-sdadsa.png",
+      "bytes": 477663,
+      "sha256": "92de05f2971dcdd46f3a26fca41acad177ac4ed0a1a5e7cc02cb225fe110de0c"
+    },
+    {
+      "path": "capturas/destiny-cargando.png",
+      "url": "https://brute.eternaltwin.org/capturas/destiny-cargando.png",
+      "bytes": 229299,
+      "sha256": "6a7e88e652e1112d318338a254d7813e9ef0fc45f92f71d9b4575a443db66f78"
+    },
+    {
+      "path": "capturas/dojo.png",
+      "url": "https://brute.eternaltwin.org/capturas/dojo.png",
+      "bytes": 347936,
+      "sha256": "272796b7ca12aa3f0c073d459b06eee453857bc213c85af494fc102901850cfc"
+    },
+    {
+      "path": "capturas/inventory-sin-login.png",
+      "url": "https://brute.eternaltwin.org/capturas/inventory-sin-login.png",
+      "bytes": 241051,
+      "sha256": "67093004e233842c38bfee947f44e453690f5c17c42492b5e9d9b5a90b48f579"
+    },
+    {
+      "path": "catalogos/pets.json",
+      "url": "https://brute.eternaltwin.org/catalogos/pets.json",
+      "bytes": 384,
+      "sha256": "54648809e4efaffd39898c8bc88c641b7b9593eb36327a08166aa3ea102edffc"
+    },
+    {
+      "path": "catalogos/sfx-spritemap.json",
+      "url": "https://brute.eternaltwin.org/catalogos/sfx-spritemap.json",
+      "bytes": 8031,
+      "sha256": "22a45992bd0dd6c2f30d0834b02128a7e49ba2008365b34fa152dbb222db69cc"
+    },
+    {
+      "path": "catalogos/skills.json",
+      "url": "https://brute.eternaltwin.org/catalogos/skills.json",
+      "bytes": 19351,
+      "sha256": "198936bf0cbe05ba901f9c2f8f6ee71f30115626b741070fbc96da2f85ba417b"
+    },
+    {
+      "path": "catalogos/weapons.json",
+      "url": "https://brute.eternaltwin.org/catalogos/weapons.json",
+      "bytes": 7589,
+      "sha256": "6a31038c9e8becf8541a2d13883f6f840763565ee25ea655909ed2f5c3391681"
+    },
+    {
+      "path": "favicon-16x16.png",
+      "url": "https://brute.eternaltwin.org/favicon-16x16.png",
+      "bytes": 1478,
+      "sha256": "c3361d7513ab05ad93d4ec3902ff8febbeb4f40cb25131e4928cda678af2d353"
+    },
+    {
+      "path": "favicon-32x32.png",
+      "url": "https://brute.eternaltwin.org/favicon-32x32.png",
+      "bytes": 3097,
+      "sha256": "e533be42e99f537476e23b27478bb45de8728a6a0095a8d5d9ef4c31ae194cbc"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://brute.eternaltwin.org/favicon.ico",
+      "bytes": 15086,
+      "sha256": "81560cfb5a975f74ec5ba672089836630aed3e8355d651b1c4f360a99529e453"
+    },
+    {
+      "path": "images/achievements/agility100.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/agility100.svg",
+      "bytes": 3976,
+      "sha256": "3ae8591c8ce6f566eb6632e21cc8291bcd794598a553bd73c81aae1f0f9f491f"
+    },
+    {
+      "path": "images/achievements/agility50.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/agility50.svg",
+      "bytes": 4542,
+      "sha256": "9cc7f7c21e7866d87e205496edfc95a129bfaf7f5f31e9968f7f783b3dacd9ed"
+    },
+    {
+      "path": "images/achievements/bandage_potion.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/bandage_potion.svg",
+      "bytes": 5683,
+      "sha256": "0368384bb3b239d6d26aa27e0c94d0b1a5adaecf1cdfb0c2645546bb2b0f7c59"
+    },
+    {
+      "path": "images/achievements/bear.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/bear.svg",
+      "bytes": 9925,
+      "sha256": "d01ec1fc3d44eae5c9d2b55a6a1d5e3dbfc6b81a0902455615cd5b1088922695"
+    },
+    {
+      "path": "images/achievements/beta.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/beta.svg",
+      "bytes": 16281,
+      "sha256": "db02d5008338efd143dc3dbb0e8478b77f31284a1dcdac4cc7f4cfc600c9c6fe"
+    },
+    {
+      "path": "images/achievements/block4b2b.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/block4b2b.svg",
+      "bytes": 19311,
+      "sha256": "41fcdcbaa5f373330a8e1c0e53550e27150a19fd4c3985c2ff5ec90fd9a258eb"
+    },
+    {
+      "path": "images/achievements/bug.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/bug.svg",
+      "bytes": 33270,
+      "sha256": "d45da881655e1049bf9ceaa09d14658baf785f3ed9b3914d82ccc03cfd2fda23"
+    },
+    {
+      "path": "images/achievements/combo3.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/combo3.svg",
+      "bytes": 12308,
+      "sha256": "881ef4147b1416d67a1d1f38fd45f2b6c441a0ce484d7ee01c6737b7ac84b600"
+    },
+    {
+      "path": "images/achievements/combo4.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/combo4.svg",
+      "bytes": 14836,
+      "sha256": "f5ab1e7fad5abb32f906bbe86906e4def96198eb310376c9570079e8372c2b77"
+    },
+    {
+      "path": "images/achievements/combo5.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/combo5.svg",
+      "bytes": 14221,
+      "sha256": "5756bf31dede6a4efe7f6bee15066a0e22c519e03961c3ef5bc1a3518f3cb316"
+    },
+    {
+      "path": "images/achievements/counter4b2b.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/counter4b2b.svg",
+      "bytes": 9586,
+      "sha256": "9da87d43bf0a3abf9b025f125404f2404ebf00db705ef184f03ad8d864278d55"
+    },
+    {
+      "path": "images/achievements/counter5.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/counter5.svg",
+      "bytes": 24746,
+      "sha256": "5fefd695a7d843a50497b6b61d9c0e747d12a0fe78cda69813bc4474c4645736"
+    },
+    {
+      "path": "images/achievements/defeats.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/defeats.svg",
+      "bytes": 10480,
+      "sha256": "665096a696aa207778b39aaabdcf04fb599db4592995768e1a6e17bc0fef4090"
+    },
+    {
+      "path": "images/achievements/disarm4.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/disarm4.svg",
+      "bytes": 19987,
+      "sha256": "dc9f6c2c486225cac8da5d4d338cf99a3bb49b6bd0096a2e6aa3e4e1c5bccb49"
+    },
+    {
+      "path": "images/achievements/disarm8.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/disarm8.svg",
+      "bytes": 37473,
+      "sha256": "6523132bc874b04bb9f36fe815b24b5dce896bd6175125ff8d641d3a0a9f545f"
+    },
+    {
+      "path": "images/achievements/dog.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/dog.svg",
+      "bytes": 10631,
+      "sha256": "981a18245a9aa2d82569b9545e17acb04c33cdd388f71f3f36c23e2596d1c85c"
+    },
+    {
+      "path": "images/achievements/doubleBoost.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/doubleBoost.svg",
+      "bytes": 9524,
+      "sha256": "fe380e2774b0a2e5094b0134eba708df197e797e994529be127e1de4fba25f97"
+    },
+    {
+      "path": "images/achievements/evade4b2b.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/evade4b2b.svg",
+      "bytes": 16766,
+      "sha256": "8bd049c609db57e8439cbb32574961d7bb7d34702c5b550095327677a3f663da"
+    },
+    {
+      "path": "images/achievements/felineAgility.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/felineAgility.svg",
+      "bytes": 11214,
+      "sha256": "9b1bf8e67eda01cdc1b62d9e2b58dbd30b2b7c85dd784836780c7dbc89bd72fc"
+    },
+    {
+      "path": "images/achievements/fifteenWeapons.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/fifteenWeapons.svg",
+      "bytes": 20300,
+      "sha256": "bac520152b53faa0e407480f01e9c4d5151c7b3a3b5acc66defd97c41a9314fb"
+    },
+    {
+      "path": "images/achievements/fiveWeapons.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/fiveWeapons.svg",
+      "bytes": 8353,
+      "sha256": "477b1f174b6d1ad6a86783e5f5db9f460a55c6e040b8818db99914b1987ff05b"
+    },
+    {
+      "path": "images/achievements/flawless.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/flawless.svg",
+      "bytes": 10065,
+      "sha256": "d6f6c8b90b9062ddc1a155fb147ee18ae392b2b8f43624f5be395223e794010b"
+    },
+    {
+      "path": "images/achievements/header.webp",
+      "url": "https://brute.eternaltwin.org/images/achievements/header.webp",
+      "bytes": 390,
+      "sha256": "1e4fd97be539f7dcad89a9e73df69e4bbc57a5e74369895470a8af27f96cc303"
+    },
+    {
+      "path": "images/achievements/herculStr_hammer_fierceBrute.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/herculStr_hammer_fierceBrute.svg",
+      "bytes": 11450,
+      "sha256": "62fed52eab672c9322eb7d0cb931ec4b635c2429bae462a859d7c52cdd87eba8"
+    },
+    {
+      "path": "images/achievements/herculeanStrength.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/herculeanStrength.svg",
+      "bytes": 11598,
+      "sha256": "4dba612fe3fb019a5f87d4a95d010381c9c805ab3468ec79ebf65729a1c58f3f"
+    },
+    {
+      "path": "images/achievements/hit20times.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/hit20times.svg",
+      "bytes": 8051,
+      "sha256": "c66d422358d83ab03e26294393520bf4a9a9cf12dcc00037d1e3828d70e51f78"
+    },
+    {
+      "path": "images/achievements/hostility_counterWeapon.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/hostility_counterWeapon.svg",
+      "bytes": 10771,
+      "sha256": "b3f45d67f58ee8e5d97ae6920a62304941dba79aa7176790eed21ec306d8a47e"
+    },
+    {
+      "path": "images/achievements/hp300.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/hp300.svg",
+      "bytes": 22048,
+      "sha256": "f926bb0cdee0fe8a859273e41e608e0261ccfe89d6d7f808b147bc41a776c88d"
+    },
+    {
+      "path": "images/achievements/hp600.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/hp600.svg",
+      "bytes": 20800,
+      "sha256": "e243ca2946d93c3b90ceb7430a24a0809f12fec944083c884be6a62df996f675"
+    },
+    {
+      "path": "images/achievements/immortality.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/immortality.svg",
+      "bytes": 7255,
+      "sha256": "36323ded3f83c1a63cad03bbe30205d3de1e0d0580e45b2969e5045647d02d7d"
+    },
+    {
+      "path": "images/achievements/lightningBolt.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/lightningBolt.svg",
+      "bytes": 11482,
+      "sha256": "ff89ccdd6b6983a9bbdbfeabb5e1900a13ee244bdddf2e3f0f9aee7b978c0410"
+    },
+    {
+      "path": "images/achievements/lightningBolt_firstStrike.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/lightningBolt_firstStrike.svg",
+      "bytes": 31310,
+      "sha256": "37a5fe0f254f90820d7b71c7d931c289809ba2de165df3c04f2a431b870f904a"
+    },
+    {
+      "path": "images/achievements/looseAgainst2.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/looseAgainst2.svg",
+      "bytes": 13774,
+      "sha256": "e3e758db8354d32fc66bdac6eb0b35979c284aa1c843ab4c0fc4af51bd321859"
+    },
+    {
+      "path": "images/achievements/looseAgainst3.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/looseAgainst3.svg",
+      "bytes": 7463,
+      "sha256": "88212119a486ab9fb94e1c61a6698ac1fe514b93c3b35b2011015ce512e70da0"
+    },
+    {
+      "path": "images/achievements/looseAgainst4.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/looseAgainst4.svg",
+      "bytes": 5625,
+      "sha256": "c8b5c2b4883146a4ebd84d8e074d6e24f1d6b9337ed7379fb57745fecccab0f3"
+    },
+    {
+      "path": "images/achievements/maxLevel.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/maxLevel.svg",
+      "bytes": 7890,
+      "sha256": "7e16c3aa060dca87f5c0d9c31d6404b372088a7d39750936d5052e810abb5297"
+    },
+    {
+      "path": "images/achievements/rankUp6.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/rankUp6.svg",
+      "bytes": 7056,
+      "sha256": "8f99c3cded506aeb72aadd3d7bc135bbda3f1f6d9c13e5a7410b97f48a0ee4aa"
+    },
+    {
+      "path": "images/achievements/rankUp7.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/rankUp7.svg",
+      "bytes": 12849,
+      "sha256": "1daf8baa67292df744d107f8077d22bff7b26201f6aa113e74418a45e1c8f856"
+    },
+    {
+      "path": "images/achievements/rankUp8.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/rankUp8.svg",
+      "bytes": 8508,
+      "sha256": "c3842fc2768a091ed2e199e15bd1dd09d4b481f676d3953c213900579360ce0b"
+    },
+    {
+      "path": "images/achievements/rankUp9.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/rankUp9.svg",
+      "bytes": 8492,
+      "sha256": "4da457c4e4bd0d6a680d447184d7c44080fbfa8bfe6107eb6def9a6f3520035d"
+    },
+    {
+      "path": "images/achievements/reconnaissance_monk.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/reconnaissance_monk.svg",
+      "bytes": 15424,
+      "sha256": "6ec4f6ec1b8c27b409379cdee95196f694af73d0f6c108a2f71e2c65cb3a3e9b"
+    },
+    {
+      "path": "images/achievements/saboteur.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/saboteur.svg",
+      "bytes": 18979,
+      "sha256": "2eaf591ce8d9e67d855877368918fa3faa56eab25c341cca93707b6a8d705ea1"
+    },
+    {
+      "path": "images/achievements/sacrifice.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/sacrifice.svg",
+      "bytes": 4286,
+      "sha256": "d29fd4842e716acb9fbf8bfda54da76a438f8fc83ca1ade8c636a540bdab889e"
+    },
+    {
+      "path": "images/achievements/shield_counterAttack.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/shield_counterAttack.svg",
+      "bytes": 24355,
+      "sha256": "2686e1a3f26ed827da1c4f7ea2c5e9082dd96ecb5ef4efbb4548a1c2fad65864"
+    },
+    {
+      "path": "images/achievements/shock.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/shock.svg",
+      "bytes": 8780,
+      "sha256": "03495ffdf3411e7e57a542c6469a74f08ec8d2aca6a2012cf0b2da2b3696a420"
+    },
+    {
+      "path": "images/achievements/singleHitWin.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/singleHitWin.svg",
+      "bytes": 6138,
+      "sha256": "9a16128bc7fe3c11b5065bec8e92f5a1294c1c42fa0b06d550cba4002aaa9657"
+    },
+    {
+      "path": "images/achievements/speed100.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/speed100.svg",
+      "bytes": 3461,
+      "sha256": "f687b98e528c014e466abd769f1704fca3a419668ede1851691b20a750468875"
+    },
+    {
+      "path": "images/achievements/speed50.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/speed50.svg",
+      "bytes": 4040,
+      "sha256": "7b1f2e9427adb84b626749f4f7a63de6f4ab438070274f5e1d336d6af7a39b94"
+    },
+    {
+      "path": "images/achievements/steal2Weapons.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/steal2Weapons.svg",
+      "bytes": 7202,
+      "sha256": "fb3d4d4f7e7025e3985080fab631fe08451d978e36fe8b4b7f147df07b97dc9d"
+    },
+    {
+      "path": "images/achievements/strength100.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/strength100.svg",
+      "bytes": 4474,
+      "sha256": "c2000a7fe11b75e19621f915bbde7e1bbce4d92044b1bfca691eca15e9e7359c"
+    },
+    {
+      "path": "images/achievements/strength50.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/strength50.svg",
+      "bytes": 5052,
+      "sha256": "75106253b3f3486af7dde8a19018d894edf7f90616d7b097e6a4e08caa614ba5"
+    },
+    {
+      "path": "images/achievements/tenWeapons.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/tenWeapons.svg",
+      "bytes": 13497,
+      "sha256": "128dd886f8dce1615a299d01388b0b9f3adc47c6d953d7f19604c8828c88df18"
+    },
+    {
+      "path": "images/achievements/throw10b2b.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/throw10b2b.svg",
+      "bytes": 8339,
+      "sha256": "46db658b5f68b6a3bd32c97dd744c74ca6d46ac3dde42cd4382f4f0bef3315f5"
+    },
+    {
+      "path": "images/achievements/tripleBoost.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/tripleBoost.svg",
+      "bytes": 17243,
+      "sha256": "2e44378838c4c6aec08c7f6cd9e16241e46eefd932b55a6d2e2d131921394c85"
+    },
+    {
+      "path": "images/achievements/tripleDogs.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/tripleDogs.svg",
+      "bytes": 27923,
+      "sha256": "a8c255fa98ddc6c4937403fddf93f6fbf128a01dcb507dd7bc1a7c4e30856ac5"
+    },
+    {
+      "path": "images/achievements/vitality.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/vitality.svg",
+      "bytes": 6533,
+      "sha256": "dd85fa769f5e20372c0a07916c953f5ad4930c674163c66848c146f8f8a4d48d"
+    },
+    {
+      "path": "images/achievements/weaponsHeavy3.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/weaponsHeavy3.svg",
+      "bytes": 9300,
+      "sha256": "7a30749bc936f0504719bad0bb3a85db0f2428d2407da0da0ff2d4466d633963"
+    },
+    {
+      "path": "images/achievements/weaponsLong3.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/weaponsLong3.svg",
+      "bytes": 12510,
+      "sha256": "465f4c4b80a5806a9730107ca3e766edb31c8b241678ac78f64e355ef712e7ab"
+    },
+    {
+      "path": "images/achievements/weaponsMaster_sharp_bodybuilder_heavy.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/weaponsMaster_sharp_bodybuilder_heavy.svg",
+      "bytes": 20070,
+      "sha256": "1c4225f80c68f5be12194ec99cea475bbd04037e8ee7510c3e3be16cdb156837"
+    },
+    {
+      "path": "images/achievements/weaponsSharp3.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/weaponsSharp3.svg",
+      "bytes": 14378,
+      "sha256": "972fb584d722dfa1d0d2f9842dc9b157175101ae9f27faf63f0008fe20f9464d"
+    },
+    {
+      "path": "images/achievements/win.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/win.svg",
+      "bytes": 2297,
+      "sha256": "d5df6fe1ec5b67166bb192eef1505da3a404cdf17a85468aa41326cb477a2b7d"
+    },
+    {
+      "path": "images/achievements/winAgainst2.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/winAgainst2.svg",
+      "bytes": 9498,
+      "sha256": "08886923477ad63faa8a87762690e7f3249cc6735dfbfeb0b91c22f430408c57"
+    },
+    {
+      "path": "images/achievements/winAgainst3.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/winAgainst3.svg",
+      "bytes": 7638,
+      "sha256": "713e587d603cca09358f3d4e2f9827af5602e25d1fa769c22f1795784891bc28"
+    },
+    {
+      "path": "images/achievements/winAgainst4.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/winAgainst4.svg",
+      "bytes": 30666,
+      "sha256": "6489ae80a8d2cd0ebf1d8d75b005a350b2d774428d488147c598ae06d88f2e8b"
+    },
+    {
+      "path": "images/achievements/winWith1HP.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/winWith1HP.svg",
+      "bytes": 10492,
+      "sha256": "58f761dc81619c0658b5dcbaba607321ff2aeabb5278426cfac3f18cfc7ce043"
+    },
+    {
+      "path": "images/achievements/wins.svg",
+      "url": "https://brute.eternaltwin.org/images/achievements/wins.svg",
+      "bytes": 20621,
+      "sha256": "1d45d9fa87ca59e02ec5eb62faea1cf6aa163618c1ed4c8c48b6ed577a044067"
+    },
+    {
+      "path": "images/arena/bear.webp",
+      "url": "https://brute.eternaltwin.org/images/arena/bear.webp",
+      "bytes": 5336,
+      "sha256": "b711fa35114eb5c86139a2a3d3a685fe6fe19ea4d12c048b52bca9f29ff07389"
+    },
+    {
+      "path": "images/arena/brute-bg-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/arena/brute-bg-hover.webp",
+      "bytes": 858,
+      "sha256": "b05b2dddb5d2b6957b3f55bf37097ad83e1958db1cb8e1f542becaaf2997766b"
+    },
+    {
+      "path": "images/arena/brute-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/arena/brute-bg.webp",
+      "bytes": 986,
+      "sha256": "68789f394f6a98d634a116b47ff9a9ed28cbcf2b1b6289fb14bbc0b39ba28549"
+    },
+    {
+      "path": "images/arena/referee.webp",
+      "url": "https://brute.eternaltwin.org/images/arena/referee.webp",
+      "bytes": 7884,
+      "sha256": "d53c31a2db02fea0ad95480f75f58c8989c43fc7fc5153724466d11f2cc323c0"
+    },
+    {
+      "path": "images/button-hover.gif",
+      "url": "https://brute.eternaltwin.org/images/button-hover.gif",
+      "bytes": 2673,
+      "sha256": "b20622236d48bd2e462086a9c5b5a021ec2a2d882cbe8f731c00b7cd85102857"
+    },
+    {
+      "path": "images/button-hover.svg",
+      "url": "https://brute.eternaltwin.org/images/button-hover.svg",
+      "bytes": 18411,
+      "sha256": "f7272eab98fddbc504ae532664e3181443b9996eb0484d62955a5e7cf4866553"
+    },
+    {
+      "path": "images/button.gif",
+      "url": "https://brute.eternaltwin.org/images/button.gif",
+      "bytes": 2886,
+      "sha256": "023662fc80160bf704c4728e3da4bacbc9b60b041834d9cf20e3a389ebf258ed"
+    },
+    {
+      "path": "images/button.svg",
+      "url": "https://brute.eternaltwin.org/images/button.svg",
+      "bytes": 17983,
+      "sha256": "b8e7560e8de446496eb79f724bb5d05aae8b9c2caf2b2a999b424e3a5885e77c"
+    },
+    {
+      "path": "images/clan/friendly.webp",
+      "url": "https://brute.eternaltwin.org/images/clan/friendly.webp",
+      "bytes": 118,
+      "sha256": "4f07d2af0b4246001ab96adca0bc9b8faa3365f0ff91ffb6798f08957c430cb8"
+    },
+    {
+      "path": "images/clan/lock.gif",
+      "url": "https://brute.eternaltwin.org/images/clan/lock.gif",
+      "bytes": 335,
+      "sha256": "74e5793fb35daf60837fb03ac2e6454e6341f6af059f7f9c6e34b91ad2c79059"
+    },
+    {
+      "path": "images/clan/master.gif",
+      "url": "https://brute.eternaltwin.org/images/clan/master.gif",
+      "bytes": 192,
+      "sha256": "b9317e986644ed17b6f43ef460c7fa4e8de193c97d71cde257ed34bee4a0598c"
+    },
+    {
+      "path": "images/clan/pinned.png",
+      "url": "https://brute.eternaltwin.org/images/clan/pinned.png",
+      "bytes": 389,
+      "sha256": "b78e9f778307fa2b6395d74334db6db0a89c7ae20f42bc6809d7c79b9f4c2053"
+    },
+    {
+      "path": "images/clan/sort.webp",
+      "url": "https://brute.eternaltwin.org/images/clan/sort.webp",
+      "bytes": 126,
+      "sha256": "1a3853cbdd9a08cbfff150f9b3a762b0f3f0c2059f015752543f34187a8750c4"
+    },
+    {
+      "path": "images/clan/war.webp",
+      "url": "https://brute.eternaltwin.org/images/clan/war.webp",
+      "bytes": 558,
+      "sha256": "7e4a576de25d7ab69fac4085efae5f879820cbf16bd3aa93669bd4f1c4b7b35b"
+    },
+    {
+      "path": "images/creation/arrow.png",
+      "url": "https://brute.eternaltwin.org/images/creation/arrow.png",
+      "bytes": 738,
+      "sha256": "133534e668e5c6d71faf1415b3cf56574f6572b0e1aa62ea63def34baf4d3bbc"
+    },
+    {
+      "path": "images/creation/bg.png",
+      "url": "https://brute.eternaltwin.org/images/creation/bg.png",
+      "bytes": 1931,
+      "sha256": "d0ab47e2bf410021eeb19ef30520a45a9e4aff8aaffbd8201641d8202a5fb32a"
+    },
+    {
+      "path": "images/creation/bodyType.svg",
+      "url": "https://brute.eternaltwin.org/images/creation/bodyType.svg",
+      "bytes": 10107,
+      "sha256": "a9fc856e958a8900a2a8b681fe0aaf2656d6f33cfe9184005e3cc63d8597e9b0"
+    },
+    {
+      "path": "images/creation/broken.png",
+      "url": "https://brute.eternaltwin.org/images/creation/broken.png",
+      "bytes": 1409,
+      "sha256": "c393eb4f3aad632e161708f3201827e45f28e1ecec57bdaaf1fe1cc1abeb6319"
+    },
+    {
+      "path": "images/creation/color.svg",
+      "url": "https://brute.eternaltwin.org/images/creation/color.svg",
+      "bytes": 17020,
+      "sha256": "0adad95796f0bd0b17c8a0d4a2ac1fed3033ffedf42797a9b6161f370e98c78b"
+    },
+    {
+      "path": "images/creation/input.svg",
+      "url": "https://brute.eternaltwin.org/images/creation/input.svg",
+      "bytes": 11017,
+      "sha256": "ea549611c5273d9632560e6a10db755399f22ea95046ce5dd44c52c76d1f259a"
+    },
+    {
+      "path": "images/creation/noCharacter.webp",
+      "url": "https://brute.eternaltwin.org/images/creation/noCharacter.webp",
+      "bytes": 4378,
+      "sha256": "ff28feb69b05609cbf6a99c961a30172dd59c0946ce9ce9159c03d6b0614a6ad"
+    },
+    {
+      "path": "images/creation/scratches.png",
+      "url": "https://brute.eternaltwin.org/images/creation/scratches.png",
+      "bytes": 1636,
+      "sha256": "edfc13f261d2d3b9745bb85db571b389ad93936dcd042891e65693e20db43405"
+    },
+    {
+      "path": "images/dark/en/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/dark/en/cell/arena.webp",
+      "bytes": 4728,
+      "sha256": "7e68a4fc4d53fd82b122e82a1b052003b0a4e403ab0e79338de81ae53f7d9435"
+    },
+    {
+      "path": "images/dark/es/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/dark/es/cell/arena.webp",
+      "bytes": 4728,
+      "sha256": "7e68a4fc4d53fd82b122e82a1b052003b0a4e403ab0e79338de81ae53f7d9435"
+    },
+    {
+      "path": "images/de/cell/a-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/de/cell/a-bg.webp",
+      "bytes": 1064,
+      "sha256": "5cad46b6e35a1123b62fb39cabcd473b2de3f50418c0ccfe8271f8649be6b0b7"
+    },
+    {
+      "path": "images/de/cell/arena-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/de/cell/arena-hover.webp",
+      "bytes": 2814,
+      "sha256": "ba8bc36a104140894e6afe6b008f3d12d4133eb119bee1dc5edbb2be7b2e0f16"
+    },
+    {
+      "path": "images/de/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/de/cell/arena.webp",
+      "bytes": 2686,
+      "sha256": "36e608fa3efd02c46998051210fdbfa29b77c0b9ca46fdc9714bb0bd4cf160ed"
+    },
+    {
+      "path": "images/de/cell/tournament-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/de/cell/tournament-hover.webp",
+      "bytes": 2650,
+      "sha256": "fc4adb99f4d69445afb4bd63b750b4fba28612ef9cd72ef4cc20f40f91be3da8"
+    },
+    {
+      "path": "images/de/cell/tournament.webp",
+      "url": "https://brute.eternaltwin.org/images/de/cell/tournament.webp",
+      "bytes": 2802,
+      "sha256": "cbc84e4f823e7aa41e141ceb013f7ba056000a1482b85e9ddcc91ddb6a5f018e"
+    },
+    {
+      "path": "images/ear.gif",
+      "url": "https://brute.eternaltwin.org/images/ear.gif",
+      "bytes": 130,
+      "sha256": "d15823496c9a59368e45264aa28689c006dc32ffc27707967538a90a06b330aa"
+    },
+    {
+      "path": "images/en/cell/a-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/en/cell/a-bg.webp",
+      "bytes": 1064,
+      "sha256": "5cad46b6e35a1123b62fb39cabcd473b2de3f50418c0ccfe8271f8649be6b0b7"
+    },
+    {
+      "path": "images/en/cell/arena-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/en/cell/arena-hover.webp",
+      "bytes": 2814,
+      "sha256": "ba8bc36a104140894e6afe6b008f3d12d4133eb119bee1dc5edbb2be7b2e0f16"
+    },
+    {
+      "path": "images/en/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/en/cell/arena.webp",
+      "bytes": 2686,
+      "sha256": "36e608fa3efd02c46998051210fdbfa29b77c0b9ca46fdc9714bb0bd4cf160ed"
+    },
+    {
+      "path": "images/en/cell/tournament-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/en/cell/tournament-hover.webp",
+      "bytes": 2650,
+      "sha256": "fc4adb99f4d69445afb4bd63b750b4fba28612ef9cd72ef4cc20f40f91be3da8"
+    },
+    {
+      "path": "images/en/cell/tournament.webp",
+      "url": "https://brute.eternaltwin.org/images/en/cell/tournament.webp",
+      "bytes": 2802,
+      "sha256": "cbc84e4f823e7aa41e141ceb013f7ba056000a1482b85e9ddcc91ddb6a5f018e"
+    },
+    {
+      "path": "images/en/header/head.webp",
+      "url": "https://brute.eternaltwin.org/images/en/header/head.webp",
+      "bytes": 21146,
+      "sha256": "780bb7c1303386ae8bcdefcad0a368d47f26ed07db5a0128f44b61a27b8406df"
+    },
+    {
+      "path": "images/es/cell/a-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/es/cell/a-bg.webp",
+      "bytes": 1064,
+      "sha256": "5cad46b6e35a1123b62fb39cabcd473b2de3f50418c0ccfe8271f8649be6b0b7"
+    },
+    {
+      "path": "images/es/cell/arena-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/es/cell/arena-hover.webp",
+      "bytes": 2814,
+      "sha256": "ba8bc36a104140894e6afe6b008f3d12d4133eb119bee1dc5edbb2be7b2e0f16"
+    },
+    {
+      "path": "images/es/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/es/cell/arena.webp",
+      "bytes": 2686,
+      "sha256": "36e608fa3efd02c46998051210fdbfa29b77c0b9ca46fdc9714bb0bd4cf160ed"
+    },
+    {
+      "path": "images/es/cell/tournament-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/es/cell/tournament-hover.webp",
+      "bytes": 2650,
+      "sha256": "fc4adb99f4d69445afb4bd63b750b4fba28612ef9cd72ef4cc20f40f91be3da8"
+    },
+    {
+      "path": "images/es/cell/tournament.webp",
+      "url": "https://brute.eternaltwin.org/images/es/cell/tournament.webp",
+      "bytes": 2802,
+      "sha256": "cbc84e4f823e7aa41e141ceb013f7ba056000a1482b85e9ddcc91ddb6a5f018e"
+    },
+    {
+      "path": "images/es/header/head.webp",
+      "url": "https://brute.eternaltwin.org/images/es/header/head.webp",
+      "bytes": 19518,
+      "sha256": "06e4adbfa57fc62db3ea052ee34b9513154bbc161c04e4c15bdd0cddd401d502"
+    },
+    {
+      "path": "images/event.webp",
+      "url": "https://brute.eternaltwin.org/images/event.webp",
+      "bytes": 540,
+      "sha256": "143081817b16b5bb732c521a8ec3f1321400d1d363a9a19c77d38adafb408391"
+    },
+    {
+      "path": "images/fr/cell/a-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/fr/cell/a-bg.webp",
+      "bytes": 854,
+      "sha256": "e2e960f54e568aae799833e875d58985b0cd725695aa07ecd2d77a0227f05feb"
+    },
+    {
+      "path": "images/fr/cell/arena-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/fr/cell/arena-hover.webp",
+      "bytes": 2704,
+      "sha256": "521c7cb09881571042f326d57e058cdad95890e20189d8e9c2fdd370b02514d6"
+    },
+    {
+      "path": "images/fr/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/fr/cell/arena.webp",
+      "bytes": 2744,
+      "sha256": "4ad15c53e22cd6107f7c0e06cad823259c70c8659a1610281c1340a94b81a806"
+    },
+    {
+      "path": "images/fr/cell/tournament-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/fr/cell/tournament-hover.webp",
+      "bytes": 2418,
+      "sha256": "860945075a135231d05f1bbab43897fd855e188705b0ff7aff7bffa3de421241"
+    },
+    {
+      "path": "images/fr/cell/tournament.webp",
+      "url": "https://brute.eternaltwin.org/images/fr/cell/tournament.webp",
+      "bytes": 2570,
+      "sha256": "04447589eed2b1329a708f16ca36d4d22d30de0b2bccca04d715304c75a1a5f8"
+    },
+    {
+      "path": "images/game/dojo.json",
+      "url": "https://brute.eternaltwin.org/images/game/dojo.json",
+      "bytes": 1923,
+      "sha256": "e79d3414faaece0a20458f115f10d9a1342d373940a47173a75e75525b2fbc03"
+    },
+    {
+      "path": "images/game/dojo.png",
+      "url": "https://brute.eternaltwin.org/images/game/dojo.png",
+      "bytes": 75044,
+      "sha256": "fedc943d9e320dd3134f536af2fc7c409c92ecc849ba9b615f9e9e08cd3e3026"
+    },
+    {
+      "path": "images/game/misc.json",
+      "url": "https://brute.eternaltwin.org/images/game/misc.json",
+      "bytes": 68641,
+      "sha256": "4d7fcd211ebf8ec996d4f0658b212b542fa2aebb48ec6a60be58e8eab63f2150"
+    },
+    {
+      "path": "images/game/misc.png",
+      "url": "https://brute.eternaltwin.org/images/game/misc.png",
+      "bytes": 631714,
+      "sha256": "6102ef00f22fc3ef67220655e92f66f422c6c960e5af385c51753bf3408d8901"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/axe.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/axe.png",
+      "bytes": 306,
+      "sha256": "448cd6515ffd3f21edc30a1799fc56ee5778f2d461f3c2ec21c2758f4b99376c"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/baton.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/baton.png",
+      "bytes": 205,
+      "sha256": "84374f2336a62d3181cf1be1ce124b34fc539bed9614e157bbb6f61708917f4a"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/broadsword.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/broadsword.png",
+      "bytes": 305,
+      "sha256": "6fad0567388b18d26e83a109e942896d57693edd3bfbf878c26ed9dac008ff4f"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/bumps.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/bumps.png",
+      "bytes": 333,
+      "sha256": "b249873c459ac7df6062fbb17f3d80d1f654dcfe7bdaf131335b454130c7ff90"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/fan.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/fan.png",
+      "bytes": 475,
+      "sha256": "9b7fbad07f03327f37b1cc294c157c1991159410a4d652d80374f1031e9addb2"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/flail.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/flail.png",
+      "bytes": 545,
+      "sha256": "5c4a86ab737372dafeca9b2609bff8dde89772a737d69f5206ce775ee0479f37"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/fryingPan.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/fryingPan.png",
+      "bytes": 551,
+      "sha256": "33065da7a6f89e89a77a01eb045bee8358e331d19ace5720a587db14c8eecf7b"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/halbard.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/halbard.png",
+      "bytes": 441,
+      "sha256": "4f1e9e67ab8c6ed3a826a76d2ddd2c5c0014d807c901328be18e464a60db2727"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/hatchet.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/hatchet.png",
+      "bytes": 325,
+      "sha256": "b0b7edb154b08877f238685b648c12bb303fc11a1fadea29a490c182cad1309c"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/keyboard.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/keyboard.png",
+      "bytes": 637,
+      "sha256": "99bf6bee74447dad1d29bb8c292f92fae00f5ee4151990a6ab78fbe94556c6fc"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/knife.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/knife.png",
+      "bytes": 236,
+      "sha256": "902cb133ff7ab02800dd0a26380b6b4c5b33d52e8749cbf1141e371a2b700693"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/lance.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/lance.png",
+      "bytes": 291,
+      "sha256": "ac9870467fd522d7ddc0c3ce252f24d35807e6fdb8afe21e2f19e252aa8dc3d5"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/leek.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/leek.png",
+      "bytes": 406,
+      "sha256": "db456739f8bc678a99b0251abfadb5bb4104bda3ad774b414636deaf9b64e91b"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/mammothBone.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/mammothBone.png",
+      "bytes": 398,
+      "sha256": "4995f92ea2a0f08f6bf289b9f3baa0b4e22fce3f288caf6c7dc893b591f63cc2"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/morningStar.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/morningStar.png",
+      "bytes": 433,
+      "sha256": "11c8c19ec107f8d12c6059cb830e5539ca61b3e8c1d6d9bea83e0779ce61a881"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/mug.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/mug.png",
+      "bytes": 312,
+      "sha256": "ad2aa6dcdd30af38cd2d72a13a984d948f96d1d6f22b6ac1ded81609c2a029db"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/noodleBowl.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/noodleBowl.png",
+      "bytes": 502,
+      "sha256": "8b6c11d65d09d0a39ca2b55e3ef822123ea29800ac59410bbb59fee93fdda04f"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/piopio.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/piopio.png",
+      "bytes": 454,
+      "sha256": "6de4559f71b9600fb797b3464e7a9fb7f9f476f3497778e9d93d3dc8e5b7ed00"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/racquet.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/racquet.png",
+      "bytes": 358,
+      "sha256": "e1c09422eb86fc726187615e0231116f41c2ffebc5be216db3ff071980b50aa2"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/sai.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/sai.png",
+      "bytes": 303,
+      "sha256": "c5b14b5673aa9d312786921d43da1aedaa75799d59e562071aca2e1f1cc1be95"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/scimitar.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/scimitar.png",
+      "bytes": 277,
+      "sha256": "1594ff0d11c399fb604898089d9f7d3c03cc00d2d5f66ebbc08612ebaac86880"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/shuriken.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/shuriken.png",
+      "bytes": 253,
+      "sha256": "cacce943c3ad60c829043b573cd92fb893d7fc9374c36327d259d41121cc63df"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/sword.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/sword.png",
+      "bytes": 317,
+      "sha256": "8ddca893f8090489ece836e4c5605cac0424c70b11253091ca1d712f8832535d"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/trident.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/trident.png",
+      "bytes": 332,
+      "sha256": "5d7e02c2a2c93b132ab50594138395b056ede2414de2a3ae6a5d6eb7e2c3dbca"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/trombone.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/trombone.png",
+      "bytes": 547,
+      "sha256": "1a2b84c29c6a1e3e8b2e10f35282a0e2aa0c6542181c38d2d7e933ae0960abfa"
+    },
+    {
+      "path": "images/game/resources/misc/weapons/whip.png",
+      "url": "https://brute.eternaltwin.org/images/game/resources/misc/weapons/whip.png",
+      "bytes": 391,
+      "sha256": "61bc2309a2eb281ddb3033aa0f1deb3c0c52f965d6b61a794ce22084ed4606d7"
+    },
+    {
+      "path": "images/game/skills.json",
+      "url": "https://brute.eternaltwin.org/images/game/skills.json",
+      "bytes": 31694,
+      "sha256": "a45c4879b7d845cc888928f4a98c8d3c5af46ac9b310b749207f17dff9bfa6a4"
+    },
+    {
+      "path": "images/game/skills.png",
+      "url": "https://brute.eternaltwin.org/images/game/skills.png",
+      "bytes": 74631,
+      "sha256": "98923b7127626b9544a69495502c8a64bab546eefb958b12bdb3b51f00930bf1"
+    },
+    {
+      "path": "images/game/thrown-weapons.json",
+      "url": "https://brute.eternaltwin.org/images/game/thrown-weapons.json",
+      "bytes": 5660,
+      "sha256": "4434730e27818d32cce439843fb21d4b1be0541ecc52b28ef2fd71fbbbb683cb"
+    },
+    {
+      "path": "images/game/thrown-weapons.png",
+      "url": "https://brute.eternaltwin.org/images/game/thrown-weapons.png",
+      "bytes": 7629,
+      "sha256": "2f2a67554107a71a1cea191b441fcfea4a2e9fd16b4b1be4b5f86b8c2b9ebe62"
+    },
+    {
+      "path": "images/gold.png",
+      "url": "https://brute.eternaltwin.org/images/gold.png",
+      "bytes": 225,
+      "sha256": "0ce8adfc4bac7f04556614a8694be5b70797e0e4898acee83699307435253a6c"
+    },
+    {
+      "path": "images/header/head.webp",
+      "url": "https://brute.eternaltwin.org/images/header/head.webp",
+      "bytes": 2646,
+      "sha256": "71ab0f31e9ebffaab44c0de8e08a600849b8f117e502de05b7d76771dbe68598"
+    },
+    {
+      "path": "images/header/left/01.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/01.png",
+      "bytes": 27925,
+      "sha256": "11d2b43a4e6553346c82cbdf832b5e2091b0b5aa0764c217b756a42f1bebcf70"
+    },
+    {
+      "path": "images/header/left/02.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/02.png",
+      "bytes": 30640,
+      "sha256": "87ef3ecb1faca60bfd5f419e9d140d6fd3a65f8e62dd03b6d5d1686e46a08ac4"
+    },
+    {
+      "path": "images/header/left/03.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/03.png",
+      "bytes": 31177,
+      "sha256": "05d9eccb3d96aa02a40974f44cec330cb74d8121c02a1cac1c75fa998a3c658b"
+    },
+    {
+      "path": "images/header/left/04.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/04.png",
+      "bytes": 19978,
+      "sha256": "59d3825aa950de544ad6b3023c460d5d79c08ab10229c163ea9d36d3398bc44b"
+    },
+    {
+      "path": "images/header/left/05.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/05.png",
+      "bytes": 21404,
+      "sha256": "348d80d829241c21fc58c815265cf74f5fff9dc909ce1715621d088d2d246035"
+    },
+    {
+      "path": "images/header/left/06.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/06.png",
+      "bytes": 24816,
+      "sha256": "0020f19cbd19cfdf4f859df450aa374489906b21971017036f1f251924d8c8cc"
+    },
+    {
+      "path": "images/header/left/07.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/07.png",
+      "bytes": 24643,
+      "sha256": "50200c89e6522dc88b07bf8fc68c62634ff50b01f3c397a97b52a63a0ac868ae"
+    },
+    {
+      "path": "images/header/left/08.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/08.png",
+      "bytes": 25458,
+      "sha256": "2bb38620faba00e71b5fe77525829f6efd9914b6ef07faa29aa29a8cec9ee219"
+    },
+    {
+      "path": "images/header/left/09.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/09.png",
+      "bytes": 23645,
+      "sha256": "03d367ea41a4513bc7af343543462aa8042f3e060b61ad3330e49d971efc6978"
+    },
+    {
+      "path": "images/header/left/10.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/10.png",
+      "bytes": 22499,
+      "sha256": "ed4aac46db5b42a6888f153aa4acc0587c15b47b612ca05b2ccdb5796d8cfbbd"
+    },
+    {
+      "path": "images/header/left/11.png",
+      "url": "https://brute.eternaltwin.org/images/header/left/11.png",
+      "bytes": 21488,
+      "sha256": "493f93863a747b2d58c136bb7e9b4a8f33bbc79afa76a48ee214b826f0d89964"
+    },
+    {
+      "path": "images/header/right/101.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/101.png",
+      "bytes": 27988,
+      "sha256": "6cb1b5307c0d923f05c7befae0ccdcc862713dab796df8fc96996ade97e21521"
+    },
+    {
+      "path": "images/header/right/102.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/102.png",
+      "bytes": 30733,
+      "sha256": "f58e6c8559c668035072918879b0f1b67f2ca3d4cecb041ca12b36c87260549d"
+    },
+    {
+      "path": "images/header/right/103.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/103.png",
+      "bytes": 31008,
+      "sha256": "e0ef55da7936ecb48e32f8d201d65d835bde6a7b0421cd097fab96213dc24c09"
+    },
+    {
+      "path": "images/header/right/104.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/104.png",
+      "bytes": 19673,
+      "sha256": "ee19b047fa37a435171b9a3744ea9ca8028bf292a236dd982da6f11f0ce9ca07"
+    },
+    {
+      "path": "images/header/right/105.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/105.png",
+      "bytes": 21388,
+      "sha256": "d1dd2a874b6143dd55dbfb41c7a1275503bd25fac423d3096fec18b645254432"
+    },
+    {
+      "path": "images/header/right/106.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/106.png",
+      "bytes": 25038,
+      "sha256": "3b7b8f5bb28390e3d634470820e5adac677664356ebe43c948fdf8b4c3edea41"
+    },
+    {
+      "path": "images/header/right/107.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/107.png",
+      "bytes": 24617,
+      "sha256": "d6d94afd6967732ff720be7a80e8f43b2a7c7834a6e47234448fe25c76027681"
+    },
+    {
+      "path": "images/header/right/108.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/108.png",
+      "bytes": 25475,
+      "sha256": "f9ff0d6911e4c93ee7aacf64f1b7d5ccb85f9e04e9ab415bb1448e32dce8fdb3"
+    },
+    {
+      "path": "images/header/right/109.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/109.png",
+      "bytes": 23733,
+      "sha256": "2e3e4b6ff83315348a808ca15123175b74a8e07053048097ebd3553d89a15805"
+    },
+    {
+      "path": "images/header/right/110.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/110.png",
+      "bytes": 22910,
+      "sha256": "2ad9a19b11daa5bff1f7340a1c7cc6d684ddd08804ab006808a142a66ad85540"
+    },
+    {
+      "path": "images/header/right/111.png",
+      "url": "https://brute.eternaltwin.org/images/header/right/111.png",
+      "bytes": 21516,
+      "sha256": "5a7188c4495a9f50c52e8d78fb95ef876732e109b316cc843c982e87806bd9f8"
+    },
+    {
+      "path": "images/hp.webp",
+      "url": "https://brute.eternaltwin.org/images/hp.webp",
+      "bytes": 924,
+      "sha256": "d3b5dc2de5cedb8d02e890e8d11b34cdcb373abfaab3f884e429ebbe965fc90d"
+    },
+    {
+      "path": "images/inventory.png",
+      "url": "https://brute.eternaltwin.org/images/inventory.png",
+      "bytes": 8541,
+      "sha256": "58599c0a5993ebbd15791848918b26b1e3316434f419054ea96cbd50d28642b4"
+    },
+    {
+      "path": "images/inventory/bossTicket.webp",
+      "url": "https://brute.eternaltwin.org/images/inventory/bossTicket.webp",
+      "bytes": 3674,
+      "sha256": "e0c5c51726ba8c9f431fd0ea83563e23092c920d94856841572dbbcb390056d1"
+    },
+    {
+      "path": "images/inventory/customizationToken.png",
+      "url": "https://brute.eternaltwin.org/images/inventory/customizationToken.png",
+      "bytes": 6733,
+      "sha256": "929127f6bc116c58d80ee415eb63feff66cee4f273d3b6dc7f9a74eceda9c76b"
+    },
+    {
+      "path": "images/inventory/favoriteFight.png",
+      "url": "https://brute.eternaltwin.org/images/inventory/favoriteFight.png",
+      "bytes": 6971,
+      "sha256": "89eeab1ad6ec9b97015b2e933fde50b3e2f25bf4e522a2141d8241ff80d2e137"
+    },
+    {
+      "path": "images/inventory/nameChange.png",
+      "url": "https://brute.eternaltwin.org/images/inventory/nameChange.png",
+      "bytes": 7836,
+      "sha256": "1ad3a1f72fd6f5ac0129e8c94edea427d8a3e4688ebcd498f8bf5396dbda0fd4"
+    },
+    {
+      "path": "images/inventory/visualReset.png",
+      "url": "https://brute.eternaltwin.org/images/inventory/visualReset.png",
+      "bytes": 7261,
+      "sha256": "61b62983e4866283d4328654d330233c16e618471526eea99db51983ba15b5d1"
+    },
+    {
+      "path": "images/level-up/button-hover.png",
+      "url": "https://brute.eternaltwin.org/images/level-up/button-hover.png",
+      "bytes": 3082,
+      "sha256": "e3e8c53ed63347ed28d6261af9a44d35ff2acc811012fa93585ce810bbecf727"
+    },
+    {
+      "path": "images/level-up/button.png",
+      "url": "https://brute.eternaltwin.org/images/level-up/button.png",
+      "bytes": 3254,
+      "sha256": "78ccd561b4b8dbd60ae7376c696069f3fdc0f38391ad3432f456bd3fe99c042c"
+    },
+    {
+      "path": "images/motiontwin.gif",
+      "url": "https://brute.eternaltwin.org/images/motiontwin.gif",
+      "bytes": 1165,
+      "sha256": "ad831a4ada29f91703754cf0ea3757fd04c3a47caaca3fc2e98c64a02318d1d0"
+    },
+    {
+      "path": "images/pets/bear.svg",
+      "url": "https://brute.eternaltwin.org/images/pets/bear.svg",
+      "bytes": 29959,
+      "sha256": "e0ae083817698c69a231a06adde16d761c1a6e6c31c3c646224f2070c33e039a"
+    },
+    {
+      "path": "images/pets/dog1.svg",
+      "url": "https://brute.eternaltwin.org/images/pets/dog1.svg",
+      "bytes": 31196,
+      "sha256": "0fbbaf58775520e1f16f7ae3b6f3601af18afa2b63baf18b30dd23b0e7bc1f1c"
+    },
+    {
+      "path": "images/pets/dog2.svg",
+      "url": "https://brute.eternaltwin.org/images/pets/dog2.svg",
+      "bytes": 31196,
+      "sha256": "1ea1d706a8a823409c06c5be9bbdb25d93eec4bb52c8b8703674a4916748b3c9"
+    },
+    {
+      "path": "images/pets/dog3.svg",
+      "url": "https://brute.eternaltwin.org/images/pets/dog3.svg",
+      "bytes": 31196,
+      "sha256": "0ebc74e53997361c88dbb3fcb1739b0b2fdd4cfa52090fc429132d8c3bdb4c93"
+    },
+    {
+      "path": "images/pets/panther.svg",
+      "url": "https://brute.eternaltwin.org/images/pets/panther.svg",
+      "bytes": 34206,
+      "sha256": "b86474e6ba25002f8a5993105f8b8cf19a480f9777acc77760570dc1fc973c08"
+    },
+    {
+      "path": "images/pt/cell/a-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/pt/cell/a-bg.webp",
+      "bytes": 1064,
+      "sha256": "5cad46b6e35a1123b62fb39cabcd473b2de3f50418c0ccfe8271f8649be6b0b7"
+    },
+    {
+      "path": "images/pt/cell/arena-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/pt/cell/arena-hover.webp",
+      "bytes": 2814,
+      "sha256": "ba8bc36a104140894e6afe6b008f3d12d4133eb119bee1dc5edbb2be7b2e0f16"
+    },
+    {
+      "path": "images/pt/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/pt/cell/arena.webp",
+      "bytes": 2686,
+      "sha256": "36e608fa3efd02c46998051210fdbfa29b77c0b9ca46fdc9714bb0bd4cf160ed"
+    },
+    {
+      "path": "images/pt/cell/tournament-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/pt/cell/tournament-hover.webp",
+      "bytes": 2650,
+      "sha256": "fc4adb99f4d69445afb4bd63b750b4fba28612ef9cd72ef4cc20f40f91be3da8"
+    },
+    {
+      "path": "images/pt/cell/tournament.webp",
+      "url": "https://brute.eternaltwin.org/images/pt/cell/tournament.webp",
+      "bytes": 2802,
+      "sha256": "cbc84e4f823e7aa41e141ceb013f7ba056000a1482b85e9ddcc91ddb6a5f018e"
+    },
+    {
+      "path": "images/rankings/button.webp",
+      "url": "https://brute.eternaltwin.org/images/rankings/button.webp",
+      "bytes": 544,
+      "sha256": "b435b934fa46da7fb2cc63f3ac7cfdb191c65d2ed334b6e510492b3438c80756"
+    },
+    {
+      "path": "images/rankings/button_hover.webp",
+      "url": "https://brute.eternaltwin.org/images/rankings/button_hover.webp",
+      "bytes": 498,
+      "sha256": "a9165960c8b52cf5beedac3c404c0bd5e8d1772ac20ef8d6e388ee44db389758"
+    },
+    {
+      "path": "images/rankings/button_selected.webp",
+      "url": "https://brute.eternaltwin.org/images/rankings/button_selected.webp",
+      "bytes": 766,
+      "sha256": "fdc1ed52b27a1f21d0c587db2efa48bacfe0ec7688113ba90b997d176d4da4a9"
+    },
+    {
+      "path": "images/ru/cell/a-bg.webp",
+      "url": "https://brute.eternaltwin.org/images/ru/cell/a-bg.webp",
+      "bytes": 1064,
+      "sha256": "5cad46b6e35a1123b62fb39cabcd473b2de3f50418c0ccfe8271f8649be6b0b7"
+    },
+    {
+      "path": "images/ru/cell/arena-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/ru/cell/arena-hover.webp",
+      "bytes": 2768,
+      "sha256": "90ce657ab6e75bbc4124e75412da5f3596760f6d30af7f5f0903860361a00a82"
+    },
+    {
+      "path": "images/ru/cell/arena.webp",
+      "url": "https://brute.eternaltwin.org/images/ru/cell/arena.webp",
+      "bytes": 2666,
+      "sha256": "78e48e7e9c8733a05decf5754c5ba9109101e2a349330949ea71aa7f43e082bd"
+    },
+    {
+      "path": "images/ru/cell/tournament-hover.webp",
+      "url": "https://brute.eternaltwin.org/images/ru/cell/tournament-hover.webp",
+      "bytes": 2752,
+      "sha256": "5043e33f1f8ebee6e6cbcec6a4f8aa88b5381c095a285366547a6958b4b7baba"
+    },
+    {
+      "path": "images/ru/cell/tournament.webp",
+      "url": "https://brute.eternaltwin.org/images/ru/cell/tournament.webp",
+      "bytes": 2926,
+      "sha256": "e07f8dd1471a72985f881880b00548500682074b2b5bb5431cc21b2cff6a4749"
+    },
+    {
+      "path": "images/skills/tier-1/armor.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/armor.svg",
+      "bytes": 3643,
+      "sha256": "3c022f46ce754c57ca28b3d8ad2cba6fcfbbca66130a7ff112bfba4ccd1168bd"
+    },
+    {
+      "path": "images/skills/tier-1/backup.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/backup.svg",
+      "bytes": 12377,
+      "sha256": "d2290964473fb0b94b44830712b33588774b44a2beda039b2252a30ba322068b"
+    },
+    {
+      "path": "images/skills/tier-1/balletShoes.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/balletShoes.svg",
+      "bytes": 25231,
+      "sha256": "b43a3687d65e19d16f32cfa2f3b1dccc3bb9ecb9d05a001f5c2723a8fdc920d5"
+    },
+    {
+      "path": "images/skills/tier-1/bodybuilder.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/bodybuilder.svg",
+      "bytes": 8986,
+      "sha256": "650892946ab475eff42f0bb1173c8de269c3df59f67f3f1cd85945a185ea6d10"
+    },
+    {
+      "path": "images/skills/tier-1/bomb.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/bomb.svg",
+      "bytes": 4074,
+      "sha256": "4c0408af514c9c2cc13761c03ca9be9bd72d9cf565877c4ce0e80966bbb4b46c"
+    },
+    {
+      "path": "images/skills/tier-1/chaining.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/chaining.svg",
+      "bytes": 6134,
+      "sha256": "15554978fa70743cf50359d56de9c4982f438dc5f7e9d0a16be848cfa93a5fec"
+    },
+    {
+      "path": "images/skills/tier-1/chef.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/chef.svg",
+      "bytes": 8644,
+      "sha256": "652070999e9655c6c9291642453d953e11c5cd588a331ff34444d86722ddebfd"
+    },
+    {
+      "path": "images/skills/tier-1/counterAttack.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/counterAttack.svg",
+      "bytes": 7744,
+      "sha256": "978e3dc90bc24ce3c0cb67bc084564b35e29ead0c74dc0f5ed1691b4cf66a057"
+    },
+    {
+      "path": "images/skills/tier-1/cryOfTheDamned.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/cryOfTheDamned.svg",
+      "bytes": 3015,
+      "sha256": "fff09694ada56a49f3f5e0023e521ce21610dc5ad07087ff620567517ef13fd7"
+    },
+    {
+      "path": "images/skills/tier-1/deity.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/deity.svg",
+      "bytes": 27973,
+      "sha256": "00a28f8b26e422c9f8a0e3c4924310f7c28659c4f9004fafee05e415f49c12db"
+    },
+    {
+      "path": "images/skills/tier-1/determination.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/determination.svg",
+      "bytes": 7270,
+      "sha256": "7722ee569564c245fb85b8588ac3ee95ad0f49f30fe08008c008f2408fe89689"
+    },
+    {
+      "path": "images/skills/tier-1/fastMetabolism.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/fastMetabolism.svg",
+      "bytes": 7242,
+      "sha256": "ee91e502c730d1476b15689b3a7ee0c120a29d93811633d56464711c7075ea41"
+    },
+    {
+      "path": "images/skills/tier-1/felineAgility.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/felineAgility.svg",
+      "bytes": 5294,
+      "sha256": "8d76c67267b42a09600322b1cb4aeb5356f3090a0c50a1943769c421bf442565"
+    },
+    {
+      "path": "images/skills/tier-1/fierceBrute.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/fierceBrute.svg",
+      "bytes": 6566,
+      "sha256": "1a0d40d17c50153fc5424a1ba52c37ed27ec0372b2988c47aefb5002fd14b79a"
+    },
+    {
+      "path": "images/skills/tier-1/firstStrike.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/firstStrike.svg",
+      "bytes": 6045,
+      "sha256": "01c319d8641919bb0cd24ddfe8181eb2588ee0bcdb5bb7771cf201b5ab73a43d"
+    },
+    {
+      "path": "images/skills/tier-1/fistsOfFury.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/fistsOfFury.svg",
+      "bytes": 6200,
+      "sha256": "bf040e35a504c4cece3ba2cf26802e6450ded2d5d00b0e299db170fd1e20b676"
+    },
+    {
+      "path": "images/skills/tier-1/flashFlood.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/flashFlood.svg",
+      "bytes": 3787,
+      "sha256": "693779135367018e28d111f6e3caeeec911a37184025ae7d7be60240e75301b3"
+    },
+    {
+      "path": "images/skills/tier-1/hammer.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/hammer.svg",
+      "bytes": 5652,
+      "sha256": "a7b702aa85a2f817c9889c16a1ae8d9275cbea4a9d63070203a883476ebcb839"
+    },
+    {
+      "path": "images/skills/tier-1/haste.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/haste.svg",
+      "bytes": 6858,
+      "sha256": "2540c2f125f810c375590a3ac28463128d674fd2b09d271ec0dd042a3f458fe5"
+    },
+    {
+      "path": "images/skills/tier-1/herculeanStrength.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/herculeanStrength.svg",
+      "bytes": 6306,
+      "sha256": "ed694a3b0020f4eba39167a4d9d8f54e03c63c242e547c1f71e38dfd663a01a1"
+    },
+    {
+      "path": "images/skills/tier-1/hideaway.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/hideaway.svg",
+      "bytes": 31464,
+      "sha256": "2d77a78e3717af11bb0180fd0718463884230cdf602e1ca98f8af1cec4b771f4"
+    },
+    {
+      "path": "images/skills/tier-1/hostility.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/hostility.svg",
+      "bytes": 9901,
+      "sha256": "5a3ae5e64b0d1924d640624cc1f5ec1689d335bba5fc71c41eb9decec480c1ec"
+    },
+    {
+      "path": "images/skills/tier-1/hypnosis.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/hypnosis.svg",
+      "bytes": 6512,
+      "sha256": "5d9b1d555dfadbcc5cd53f23663dcc3a67edabdeac83ff7cffae8be6841671d4"
+    },
+    {
+      "path": "images/skills/tier-1/immortality.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/immortality.svg",
+      "bytes": 2916,
+      "sha256": "028ca29fbcb175b1d53afaf8d37815d875a7825434910ec06a06d5ac0dd1703d"
+    },
+    {
+      "path": "images/skills/tier-1/ironHead.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/ironHead.svg",
+      "bytes": 2970,
+      "sha256": "bf3e19c4bcddd0f445d3a670dcbeb13d3330e8e49cdcf11e3efed48767727fd4"
+    },
+    {
+      "path": "images/skills/tier-1/leadSkeleton.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/leadSkeleton.svg",
+      "bytes": 20377,
+      "sha256": "1e17fef64205ab34132891b7e71687a27bd423fee787f72a4850260c2f4d9fb7"
+    },
+    {
+      "path": "images/skills/tier-1/lightningBolt.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/lightningBolt.svg",
+      "bytes": 4053,
+      "sha256": "3b95a8b85e53735318565e75f51fb0cf40a874dd4c58ec2cfedf0dc98ab28c7d"
+    },
+    {
+      "path": "images/skills/tier-1/martialArts.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/martialArts.svg",
+      "bytes": 7373,
+      "sha256": "4fabe9abaef804e9741c26b95a16a7ae1333df55fcf74f4d5245661a8b9b7b5f"
+    },
+    {
+      "path": "images/skills/tier-1/mimic.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/mimic.svg",
+      "bytes": 9685,
+      "sha256": "b7d004223b232ad6c3c40bf69ae13804d46efef0816452ddcaffabbf3d48df88"
+    },
+    {
+      "path": "images/skills/tier-1/monk.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/monk.svg",
+      "bytes": 5876,
+      "sha256": "979109cd8b9fdfe269453c90bc03d7d73d8e5f02e499c51d9b92a81e6213c3cb"
+    },
+    {
+      "path": "images/skills/tier-1/net.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/net.svg",
+      "bytes": 4144,
+      "sha256": "a3ae84024a3bd3446f60e57bb54452d7ff0d433af3684d9729a17dc08a687734"
+    },
+    {
+      "path": "images/skills/tier-1/reconnaissance.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/reconnaissance.svg",
+      "bytes": 7567,
+      "sha256": "dbde0d17fc82010665793be30de9a0e1c4e745e5ed44388ba608fcc32d5a68f4"
+    },
+    {
+      "path": "images/skills/tier-1/regeneration.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/regeneration.svg",
+      "bytes": 13073,
+      "sha256": "bd9a221b40ccba894d9719993bce560570f4bf6f61f0fed39abd005b7c8405ef"
+    },
+    {
+      "path": "images/skills/tier-1/relentless.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/relentless.svg",
+      "bytes": 3083,
+      "sha256": "09760ea426d0fe6ad8ca38d76fa7c8a6f4b07b2daf71bb471ddf15adcd9ccd91"
+    },
+    {
+      "path": "images/skills/tier-1/reload.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/reload.svg",
+      "bytes": 66566,
+      "sha256": "ba47d20cd5be8ae9ae4df25cfad052dbb38a699cc94a0b07a46329792b05dfda"
+    },
+    {
+      "path": "images/skills/tier-1/repulse.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/repulse.svg",
+      "bytes": 8712,
+      "sha256": "86589ceab7ac55e5e5dc76f5909175c2b18e3b416077184df77199b611cace73"
+    },
+    {
+      "path": "images/skills/tier-1/resistant.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/resistant.svg",
+      "bytes": 5017,
+      "sha256": "0977f98f0565407557350fb04aa3ebf73b144f258d765d690a3894412b22a931"
+    },
+    {
+      "path": "images/skills/tier-1/rewind.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/rewind.svg",
+      "bytes": 137529,
+      "sha256": "00c603e8bc6eaf99a4eac3599dec15a3de124c65fc2dcef4f2537083e73d37a0"
+    },
+    {
+      "path": "images/skills/tier-1/sabotage.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/sabotage.svg",
+      "bytes": 3879,
+      "sha256": "c9e87c8711254004631775ecb1b1063f05a9902f3d2849e6600d41c4fa712879"
+    },
+    {
+      "path": "images/skills/tier-1/saboteur.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/saboteur.svg",
+      "bytes": 4136,
+      "sha256": "81858fe6ffbd911165150f1880a495174b26de0787c46ae845428bd5bde0bb3b"
+    },
+    {
+      "path": "images/skills/tier-1/shield.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/shield.svg",
+      "bytes": 6035,
+      "sha256": "f71c9d0cb13eec8ea5cc5748897407969e7056b5db64fc71fd28732a50c7f3f5"
+    },
+    {
+      "path": "images/skills/tier-1/shock.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/shock.svg",
+      "bytes": 4658,
+      "sha256": "b0eb72f882b64a28a66eee18713d9d516b51402169191edb79e41dbda8d303e4"
+    },
+    {
+      "path": "images/skills/tier-1/sixthSense.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/sixthSense.svg",
+      "bytes": 3620,
+      "sha256": "8b4a0bff14cd43e19855d3a62d6ac051a535785ce8ede08c8d5ea00693b30d77"
+    },
+    {
+      "path": "images/skills/tier-1/spy.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/spy.svg",
+      "bytes": 6050,
+      "sha256": "8315eae57c0f1de107cc911ebc5615682583d390bbeb013dc1f4349b61c8c88c"
+    },
+    {
+      "path": "images/skills/tier-1/stickyHands.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/stickyHands.svg",
+      "bytes": 8768,
+      "sha256": "af062cd27549fd6c99c8bc05b88f586e7de7b05ff936f8201e30fb491a8fb009"
+    },
+    {
+      "path": "images/skills/tier-1/survival.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/survival.svg",
+      "bytes": 5160,
+      "sha256": "ed58b8e82cd2ab0f9f196a9ef912b30ee91962b84738e16b241afc708051ee18"
+    },
+    {
+      "path": "images/skills/tier-1/tamer.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/tamer.svg",
+      "bytes": 3557,
+      "sha256": "0982d485f3f65f37923b8ef8d39cc663ee242194624b6000cd9c148c96de2bd0"
+    },
+    {
+      "path": "images/skills/tier-1/thief.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/thief.svg",
+      "bytes": 3890,
+      "sha256": "d9bf169eb525acfc8da9df56de7a4ec6b91d7bf1d5de161757c8ee36164e6878"
+    },
+    {
+      "path": "images/skills/tier-1/toughenedSkin.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/toughenedSkin.svg",
+      "bytes": 7277,
+      "sha256": "f1376ed547581103cb09fcaea93b8d1d180a389ace3b8c1dc487e4d7398b36b4"
+    },
+    {
+      "path": "images/skills/tier-1/tragicPotion.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/tragicPotion.svg",
+      "bytes": 3619,
+      "sha256": "73beaa98f4aeccc6ef2a7e40f2d6bba8f86faaf4ca7ddd8ce125a80e05401323"
+    },
+    {
+      "path": "images/skills/tier-1/treat.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/treat.svg",
+      "bytes": 2806,
+      "sha256": "74ddfa2853e6be643a8717da80361b80bf71831d3c91c77e837ca4acefc85f4f"
+    },
+    {
+      "path": "images/skills/tier-1/untouchable.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/untouchable.svg",
+      "bytes": 5779,
+      "sha256": "6e7156efce6856b7e592c24e74dda4bb629eaa27ed15cccdeb46d729d59452ed"
+    },
+    {
+      "path": "images/skills/tier-1/vampirism.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/vampirism.svg",
+      "bytes": 3343,
+      "sha256": "4207396c693034c3797fbd6bceac8784c93da0725b8d6b16ebf0eb06e271c4ad"
+    },
+    {
+      "path": "images/skills/tier-1/vitality.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/vitality.svg",
+      "bytes": 3087,
+      "sha256": "a3fecb146b56d8118d16e8ab13b12b754649b536a8de1ab370a6e63da03024d2"
+    },
+    {
+      "path": "images/skills/tier-1/weaponsMaster.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-1/weaponsMaster.svg",
+      "bytes": 3353,
+      "sha256": "5bfafd9be4c76f9b2476ce874dbef64f16a9d96f43d2223998602e21086f4ebf"
+    },
+    {
+      "path": "images/skills/tier-2/armor.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/armor.svg",
+      "bytes": 3646,
+      "sha256": "59d54b0bd0363a3cea0f8b08141f14bb044c6616df1e85e852dc4ca468d9a773"
+    },
+    {
+      "path": "images/skills/tier-2/backup.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/backup.svg",
+      "bytes": 12377,
+      "sha256": "4232dc069608b1ba387d73bbce9ae0b2d7c51da7165fd5fba3bb59577b804a44"
+    },
+    {
+      "path": "images/skills/tier-2/balletShoes.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/balletShoes.svg",
+      "bytes": 25231,
+      "sha256": "fc3df26859841781e8c523835005c8993467f344a536dd059c1d45d0d70360a5"
+    },
+    {
+      "path": "images/skills/tier-2/bodybuilder.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/bodybuilder.svg",
+      "bytes": 8986,
+      "sha256": "6b9e7b3b206129b219d5cf515fd0f6149a54be3610571fe4b32390329357a1ef"
+    },
+    {
+      "path": "images/skills/tier-2/bomb.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/bomb.svg",
+      "bytes": 4074,
+      "sha256": "923905e98b656ce27b36d04ff820a3bf89ad048a5a995d58c5d40800f7bfd904"
+    },
+    {
+      "path": "images/skills/tier-2/chaining.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/chaining.svg",
+      "bytes": 6137,
+      "sha256": "aad48cdd79c6d9c65a36f41aafe827b07dd8c3c112cbdfa0fbb99fe5618197a5"
+    },
+    {
+      "path": "images/skills/tier-2/chef.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/chef.svg",
+      "bytes": 8644,
+      "sha256": "dddab2e5031028b5a7d0696e2c4255c86ebd14854b39fab96d726ce81ac714a2"
+    },
+    {
+      "path": "images/skills/tier-2/counterAttack.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/counterAttack.svg",
+      "bytes": 7744,
+      "sha256": "60b81761e6c3a8ed33326b4f5257ce7c9a1659969da1b58ab45a42bbad75e706"
+    },
+    {
+      "path": "images/skills/tier-2/cryOfTheDamned.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/cryOfTheDamned.svg",
+      "bytes": 3018,
+      "sha256": "fc0c7f614fb29f45cd56288563c0b49e26458fe34c61363a4356a390ff5f02ba"
+    },
+    {
+      "path": "images/skills/tier-2/deity.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/deity.svg",
+      "bytes": 27982,
+      "sha256": "9b174519c34a61e6ade9e41253f776dba0dd8fa7de89393ed207989143dd0438"
+    },
+    {
+      "path": "images/skills/tier-2/determination.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/determination.svg",
+      "bytes": 7270,
+      "sha256": "7d8ca82e6fd240b92cef9960961f1581a16b9a4cb401c3b586b44a27be658801"
+    },
+    {
+      "path": "images/skills/tier-2/fastMetabolism.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/fastMetabolism.svg",
+      "bytes": 7257,
+      "sha256": "17c5703fd7a64c60895de20ccb33346949a4af3732824431f8264f46c1be75cc"
+    },
+    {
+      "path": "images/skills/tier-2/felineAgility.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/felineAgility.svg",
+      "bytes": 5297,
+      "sha256": "a80630bd75bdc67532c97fa8a2c8513a5112bb295847e07bd5dda1a396a923d8"
+    },
+    {
+      "path": "images/skills/tier-2/fierceBrute.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/fierceBrute.svg",
+      "bytes": 6566,
+      "sha256": "370f25a092ff199e8bd11c34d96f16e4edb2b61f79a8d6740c8be383f56e3d47"
+    },
+    {
+      "path": "images/skills/tier-2/firstStrike.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/firstStrike.svg",
+      "bytes": 6045,
+      "sha256": "b07eb80497bc1f171b393e35d0787f4c957fd5bfeb7627384416a70c5919aea0"
+    },
+    {
+      "path": "images/skills/tier-2/fistsOfFury.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/fistsOfFury.svg",
+      "bytes": 6203,
+      "sha256": "96e9ade50593b377cb33db3149b0ee451d7c27d15b123e11aabb428e375c09fa"
+    },
+    {
+      "path": "images/skills/tier-2/flashFlood.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/flashFlood.svg",
+      "bytes": 3790,
+      "sha256": "0ffd5fe0f5c032acb57f60505c0c3e6ec85ea012cbaf2c0c6456f9c690becd1a"
+    },
+    {
+      "path": "images/skills/tier-2/hammer.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/hammer.svg",
+      "bytes": 5655,
+      "sha256": "7ca69051003435f0300b6447f4111d61c9e60fb0d5ed59fab591fdba063a9696"
+    },
+    {
+      "path": "images/skills/tier-2/haste.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/haste.svg",
+      "bytes": 6861,
+      "sha256": "693ad7e3bad6c827c6d1f338dbc6f5389a33e8bcf646952bd1753044f8703256"
+    },
+    {
+      "path": "images/skills/tier-2/herculeanStrength.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/herculeanStrength.svg",
+      "bytes": 6309,
+      "sha256": "791712ed5084927bdded90892d2b6f71bb69ca939e343d8b57a238c4d700cf88"
+    },
+    {
+      "path": "images/skills/tier-2/hideaway.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/hideaway.svg",
+      "bytes": 31464,
+      "sha256": "923ea7d1cadcbac4606efab0af44379f2c8646fcdd681335bd4690f1b1826c5a"
+    },
+    {
+      "path": "images/skills/tier-2/hostility.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/hostility.svg",
+      "bytes": 9901,
+      "sha256": "44cca67ea580181feb5ddee38afb6fcaed9ffb323e0f57fcf926f6b5d4aa170c"
+    },
+    {
+      "path": "images/skills/tier-2/hypnosis.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/hypnosis.svg",
+      "bytes": 6512,
+      "sha256": "673c7f594281c4b773236385a8d36e572e7d908e481cb7a9fd8fa65f67d3d622"
+    },
+    {
+      "path": "images/skills/tier-2/immortality.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/immortality.svg",
+      "bytes": 2922,
+      "sha256": "a5a6b9c2e44132c198e2673a4fdaa581a246d5ceb0eae81cca5a252a1364b010"
+    },
+    {
+      "path": "images/skills/tier-2/ironHead.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/ironHead.svg",
+      "bytes": 2970,
+      "sha256": "12500b2ac71b9c182f4de9baa730167b241c0de9f39b9fde8f246b57379bda02"
+    },
+    {
+      "path": "images/skills/tier-2/leadSkeleton.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/leadSkeleton.svg",
+      "bytes": 20377,
+      "sha256": "c60d76d401c167e445f4f9e8b9fbf575aec2572e602964812d002c9c7ab508f7"
+    },
+    {
+      "path": "images/skills/tier-2/lightningBolt.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/lightningBolt.svg",
+      "bytes": 4056,
+      "sha256": "1f83e5545e27fee65616aaadc0508dd9aa20d7bdfe10514abee9289a999edf40"
+    },
+    {
+      "path": "images/skills/tier-2/martialArts.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/martialArts.svg",
+      "bytes": 7373,
+      "sha256": "f3284a8366317fd6ede4c6d09a5309a3b6e0fc5338273c0b9910aa77e5f08d27"
+    },
+    {
+      "path": "images/skills/tier-2/mimic.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/mimic.svg",
+      "bytes": 9688,
+      "sha256": "7ac56f39044e166a1e95ec9edb20e7228363173adbd98738a212cbc5416be043"
+    },
+    {
+      "path": "images/skills/tier-2/monk.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/monk.svg",
+      "bytes": 5876,
+      "sha256": "8bce710663cda88294260e11a0b796be6ae88d48e3b5bbb59ab882a9d83e9189"
+    },
+    {
+      "path": "images/skills/tier-2/net.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/net.svg",
+      "bytes": 4147,
+      "sha256": "ea8e5dbe21f11e119eb0dc70d4900a5a582b9e697e26df3a73e30919c320688d"
+    },
+    {
+      "path": "images/skills/tier-2/reconnaissance.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/reconnaissance.svg",
+      "bytes": 7567,
+      "sha256": "ea49d567a1946c70a9309d68ade48010f44c963dc76260be1694930127f70355"
+    },
+    {
+      "path": "images/skills/tier-2/regeneration.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/regeneration.svg",
+      "bytes": 13076,
+      "sha256": "85aff55f11bd8edb2f88b92f8500be153a706fc58c351ba5f3dfd1238895096c"
+    },
+    {
+      "path": "images/skills/tier-2/relentless.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/relentless.svg",
+      "bytes": 3083,
+      "sha256": "54ed15f72ae97265f77ecc94cb8e036da49298207431437d81284c40e12b83c0"
+    },
+    {
+      "path": "images/skills/tier-2/reload.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/reload.svg",
+      "bytes": 66566,
+      "sha256": "7382b0b3aa406f1e5f01fd90037c6d4291c40532e65131c933daed63b01153fe"
+    },
+    {
+      "path": "images/skills/tier-2/repulse.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/repulse.svg",
+      "bytes": 8718,
+      "sha256": "0322cce126f912ba6f3334d4215fd515a8be0451baf7af91e5993cdd9d6ce001"
+    },
+    {
+      "path": "images/skills/tier-2/resistant.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/resistant.svg",
+      "bytes": 5017,
+      "sha256": "f2d496862ada93a75c08fe28070621e0d79093827f24cfd8d4497cdd9d5953e0"
+    },
+    {
+      "path": "images/skills/tier-2/rewind.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/rewind.svg",
+      "bytes": 137529,
+      "sha256": "81ea3404fb31eb1038621aeb541389fd0459bb73bb86f56ea184e00b30648aa6"
+    },
+    {
+      "path": "images/skills/tier-2/sabotage.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/sabotage.svg",
+      "bytes": 3879,
+      "sha256": "e5bc2deebc166141e424b504b0f5487b68a2e048311b79457d364d108b263013"
+    },
+    {
+      "path": "images/skills/tier-2/saboteur.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/saboteur.svg",
+      "bytes": 4136,
+      "sha256": "29fbcdb9a2abf58402f9bbbedd12a8875bdf4972ce6da06b53da3a12b129828e"
+    },
+    {
+      "path": "images/skills/tier-2/shield.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/shield.svg",
+      "bytes": 6035,
+      "sha256": "1f1e5708739096ecb58f9c4db8ba06a9ad97db9d368e8670d26ad9df4bcb14eb"
+    },
+    {
+      "path": "images/skills/tier-2/shock.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/shock.svg",
+      "bytes": 4658,
+      "sha256": "b1e981e8440d77444f90b9c84c93f4c136da737b0e733977e8304e4db57a711f"
+    },
+    {
+      "path": "images/skills/tier-2/sixthSense.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/sixthSense.svg",
+      "bytes": 3626,
+      "sha256": "0a8d70ae90ab91c4bfe1b89348980f0d908a66aac4e77d82401a707e831a98f1"
+    },
+    {
+      "path": "images/skills/tier-2/spy.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/spy.svg",
+      "bytes": 6050,
+      "sha256": "1abc6b9cdd2795eb9cac4afcc37f3837d852a2c9030de52a49754f56f75430a1"
+    },
+    {
+      "path": "images/skills/tier-2/stickyHands.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/stickyHands.svg",
+      "bytes": 8771,
+      "sha256": "7c3a4bd6aa9cf7088a93c0584b04ec2d112b2e1fb27a6674f1595463d853075c"
+    },
+    {
+      "path": "images/skills/tier-2/survival.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/survival.svg",
+      "bytes": 5160,
+      "sha256": "845aa5a319a5f237ec72ed4e8a6258aa2009f69c6af32abd02be13e4d04ad1d8"
+    },
+    {
+      "path": "images/skills/tier-2/tamer.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/tamer.svg",
+      "bytes": 3560,
+      "sha256": "53dbfed93bfccbda01f54defd246e081d497b4f5991be40fb630e750b13ba66a"
+    },
+    {
+      "path": "images/skills/tier-2/thief.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/thief.svg",
+      "bytes": 3893,
+      "sha256": "be047c16ea4d353193c315d7f09aef7e2fa6026043132999ff4b70ebc00ad406"
+    },
+    {
+      "path": "images/skills/tier-2/toughenedSkin.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/toughenedSkin.svg",
+      "bytes": 7280,
+      "sha256": "3d67d665b0a82c78509e5c9bfccb4bf43bfc07de68aedc0fc292580a1fcdb49f"
+    },
+    {
+      "path": "images/skills/tier-2/tragicPotion.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/tragicPotion.svg",
+      "bytes": 3619,
+      "sha256": "a5d4fa4715289a132201c2f99bf810dcb54ed7780a2835670f29345a0904c475"
+    },
+    {
+      "path": "images/skills/tier-2/treat.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/treat.svg",
+      "bytes": 2812,
+      "sha256": "91b517d0609d879d4bcb554160dc1d733829b3d9ced4519fa307bd1e53608501"
+    },
+    {
+      "path": "images/skills/tier-2/untouchable.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/untouchable.svg",
+      "bytes": 5782,
+      "sha256": "32096d2796f10d49117c4594823c247d3cead7c0f06cd65d2c7ca07c40b51b26"
+    },
+    {
+      "path": "images/skills/tier-2/vampirism.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/vampirism.svg",
+      "bytes": 3346,
+      "sha256": "4121fccf1fe3f8543a11d1d90d31b9f4e25696b65cee4c6cf8a85a2a87507a2d"
+    },
+    {
+      "path": "images/skills/tier-2/vitality.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/vitality.svg",
+      "bytes": 3087,
+      "sha256": "ccb83675a50e07553d68a7b96687333bdf4edb28b43e4c358010996f48505b6b"
+    },
+    {
+      "path": "images/skills/tier-2/weaponsMaster.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-2/weaponsMaster.svg",
+      "bytes": 3353,
+      "sha256": "899b815ea4a0036080a752a8e1e90f9d1f553256264b7ab1a1aec2c3d267952a"
+    },
+    {
+      "path": "images/skills/tier-3/armor.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/armor.svg",
+      "bytes": 3646,
+      "sha256": "d2d03b995688607bd7f7e5ee927587473420bd46ddd2d3991e281ed6436ea5b7"
+    },
+    {
+      "path": "images/skills/tier-3/backup.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/backup.svg",
+      "bytes": 12377,
+      "sha256": "440dc839629b59b045c4c11e92366e1de02900867ae13ef443211eddfc6a8926"
+    },
+    {
+      "path": "images/skills/tier-3/balletShoes.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/balletShoes.svg",
+      "bytes": 25231,
+      "sha256": "01b19a6b45f96b861fe87161cd2d8a8e856966524161a7c10efc77ba1a5849b5"
+    },
+    {
+      "path": "images/skills/tier-3/bodybuilder.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/bodybuilder.svg",
+      "bytes": 8986,
+      "sha256": "288aa238c6cb1e8fc8a9a0739f6fef8c1975933e54adaaa7ee39c56841489eff"
+    },
+    {
+      "path": "images/skills/tier-3/bomb.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/bomb.svg",
+      "bytes": 4074,
+      "sha256": "8bae722a9a0811947468c943fd3aaee73028d00edc96b77b63d57ff8fbea9c5e"
+    },
+    {
+      "path": "images/skills/tier-3/chaining.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/chaining.svg",
+      "bytes": 6137,
+      "sha256": "f92c69fe4d6625ec3c1d8208fdd601663e0f892872f291e25fec221b5aa3aa8a"
+    },
+    {
+      "path": "images/skills/tier-3/chef.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/chef.svg",
+      "bytes": 8644,
+      "sha256": "069a81ca2afa789f163c8bc8780c8aff25b73a7741988713e03294a5bee239fc"
+    },
+    {
+      "path": "images/skills/tier-3/counterAttack.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/counterAttack.svg",
+      "bytes": 7744,
+      "sha256": "e2b5f62e6ca8e58d69a9908fdc94009cc09f8d9162047aabb8c57413c077a747"
+    },
+    {
+      "path": "images/skills/tier-3/cryOfTheDamned.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/cryOfTheDamned.svg",
+      "bytes": 3018,
+      "sha256": "bca4c1ed95a39579bf48d16e131fa3762929f14f53e41b584180af561ba83814"
+    },
+    {
+      "path": "images/skills/tier-3/deity.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/deity.svg",
+      "bytes": 27982,
+      "sha256": "e2bcaa5da6959eb2c5a1c86395c2772aa2cdd244b0dd6bcc26e2f0f2c246339e"
+    },
+    {
+      "path": "images/skills/tier-3/determination.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/determination.svg",
+      "bytes": 7270,
+      "sha256": "7d20ca31f69525c2252bf437c60a8a53166ec3d1a7d322a5eff665a3423df587"
+    },
+    {
+      "path": "images/skills/tier-3/fastMetabolism.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/fastMetabolism.svg",
+      "bytes": 7257,
+      "sha256": "f453e2c7061518cfed424098100d4f4b19560cb317a80b83729f94599ac3c04b"
+    },
+    {
+      "path": "images/skills/tier-3/felineAgility.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/felineAgility.svg",
+      "bytes": 5297,
+      "sha256": "df08f2efbe1416bce0f48e0817f963ffc9c5519aeb4ff63ba2b2d241ae33152b"
+    },
+    {
+      "path": "images/skills/tier-3/fierceBrute.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/fierceBrute.svg",
+      "bytes": 6566,
+      "sha256": "60fe1aa1ca1aaedb5c006889314bc5e49b64cb3b1f584912b4e89041b8668ac7"
+    },
+    {
+      "path": "images/skills/tier-3/firstStrike.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/firstStrike.svg",
+      "bytes": 6045,
+      "sha256": "7beb6225e12e105920541422cdbc18eb39072653a83d0a187a49a07db5cdd90d"
+    },
+    {
+      "path": "images/skills/tier-3/fistsOfFury.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/fistsOfFury.svg",
+      "bytes": 6203,
+      "sha256": "b4db43c091444412ab141f3fe8b356387f3fdd0c32c29d83d4588d00ac9778ad"
+    },
+    {
+      "path": "images/skills/tier-3/flashFlood.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/flashFlood.svg",
+      "bytes": 3790,
+      "sha256": "d4c35b38fc2c873517c448a6da9e6f77a1fa34f1c65f24bc659e699c73ee8fa3"
+    },
+    {
+      "path": "images/skills/tier-3/hammer.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/hammer.svg",
+      "bytes": 5655,
+      "sha256": "64be6cdea2449138132ebdfb2577ecd8b133f69a11e459bfbcd8413f4035926d"
+    },
+    {
+      "path": "images/skills/tier-3/haste.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/haste.svg",
+      "bytes": 6861,
+      "sha256": "4ebf6e2efce9bf75e940be9bd4b606ee562a12eb99e59e316dabd013211141ad"
+    },
+    {
+      "path": "images/skills/tier-3/herculeanStrength.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/herculeanStrength.svg",
+      "bytes": 6309,
+      "sha256": "68f522934831fd4c142e94230d435eb8ecad8c03683be95490c87b6f1161e300"
+    },
+    {
+      "path": "images/skills/tier-3/hideaway.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/hideaway.svg",
+      "bytes": 31464,
+      "sha256": "cbf0d8f6eb8294f4f18e8ac8d6bea18a55a9c802b90e4b7dd26d688b62fd91dd"
+    },
+    {
+      "path": "images/skills/tier-3/hostility.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/hostility.svg",
+      "bytes": 9901,
+      "sha256": "beb424baceed89961687c480f6e2755d2709d7af8ef89f84f83cc441a5c1dbb2"
+    },
+    {
+      "path": "images/skills/tier-3/hypnosis.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/hypnosis.svg",
+      "bytes": 6512,
+      "sha256": "7d51573badf0c225bf7eb1f5eae8b8787a1bc615ad35d0966272dec11b1edc8a"
+    },
+    {
+      "path": "images/skills/tier-3/immortality.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/immortality.svg",
+      "bytes": 2922,
+      "sha256": "d0b9ca6199431bac6436a97ac98c9542c9a4ec33468c204e50b68e74fb8e174c"
+    },
+    {
+      "path": "images/skills/tier-3/ironHead.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/ironHead.svg",
+      "bytes": 2970,
+      "sha256": "f005b3ac9a4bdee2e0d3a5b9dad8f8b698d8636cba82bab46b8cc7ff316abc0b"
+    },
+    {
+      "path": "images/skills/tier-3/leadSkeleton.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/leadSkeleton.svg",
+      "bytes": 20377,
+      "sha256": "278c740f0a8f9965b2136667fcb8022562124b3f49aa2c41a3aaf962a9806a95"
+    },
+    {
+      "path": "images/skills/tier-3/lightningBolt.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/lightningBolt.svg",
+      "bytes": 4056,
+      "sha256": "91526b24f124ad3303268c99c419ffb2ba6eb0f4daef10833bc26add903eb51d"
+    },
+    {
+      "path": "images/skills/tier-3/martialArts.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/martialArts.svg",
+      "bytes": 7373,
+      "sha256": "b6898ae8f043fda3f03fc6c5c288a05672b523e03f708e92da3804e15de84b7c"
+    },
+    {
+      "path": "images/skills/tier-3/mimic.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/mimic.svg",
+      "bytes": 9688,
+      "sha256": "0bfe41145e6540e30c8cc0993755880b3ca6e8960ab5e5c298f609a9669f5779"
+    },
+    {
+      "path": "images/skills/tier-3/monk.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/monk.svg",
+      "bytes": 5876,
+      "sha256": "5e30a98dae876b18e2172e5eeec9062cc93717e8e91412f103b899d32a343afe"
+    },
+    {
+      "path": "images/skills/tier-3/net.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/net.svg",
+      "bytes": 4147,
+      "sha256": "d56ef9f6129d5ef6b4066ab5910bd0b2477f5dce8d0f1f5df383e54967855653"
+    },
+    {
+      "path": "images/skills/tier-3/reconnaissance.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/reconnaissance.svg",
+      "bytes": 7567,
+      "sha256": "9fc0015219d49887987ae025a402a9446b62d44903a8f54cdf344c4e700a2d33"
+    },
+    {
+      "path": "images/skills/tier-3/regeneration.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/regeneration.svg",
+      "bytes": 13076,
+      "sha256": "d68fa07cb86c582c451fca318f30fdd4de43801b248a595dbac75967c11e4c5f"
+    },
+    {
+      "path": "images/skills/tier-3/relentless.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/relentless.svg",
+      "bytes": 3083,
+      "sha256": "fd37acdaaa1bec4255a1190e081f82bca2025614f913496acffb07c8f6ade0eb"
+    },
+    {
+      "path": "images/skills/tier-3/reload.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/reload.svg",
+      "bytes": 66566,
+      "sha256": "551d676b59065106a5076fabaf877f5296eceb344b92f574a61b9c990832edf0"
+    },
+    {
+      "path": "images/skills/tier-3/repulse.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/repulse.svg",
+      "bytes": 8718,
+      "sha256": "0c218e87b635c9e6faf64b1d1ff985f9278b7471a197fc228f2a6f6acb724e94"
+    },
+    {
+      "path": "images/skills/tier-3/resistant.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/resistant.svg",
+      "bytes": 5017,
+      "sha256": "373df3d05c2a6a9caac80dc28aa631e04ce9789523892952e2a05ba91ed7dd30"
+    },
+    {
+      "path": "images/skills/tier-3/rewind.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/rewind.svg",
+      "bytes": 137529,
+      "sha256": "3f9a5b909965f25d3325ac8c4261b4867c0178cb337e9fc53e043f877db9b630"
+    },
+    {
+      "path": "images/skills/tier-3/sabotage.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/sabotage.svg",
+      "bytes": 3879,
+      "sha256": "ef7eda98ef37dc7789ea3f94796b18967190c5b058cf644968c4e86acccdbff8"
+    },
+    {
+      "path": "images/skills/tier-3/saboteur.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/saboteur.svg",
+      "bytes": 4136,
+      "sha256": "f5c39d5355833469106a6dd43c2f4ed8c3812759b861542304c8b6027f0b8639"
+    },
+    {
+      "path": "images/skills/tier-3/shield.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/shield.svg",
+      "bytes": 6035,
+      "sha256": "82fa39bec5af1076be6a0742a9dfd00462942a3d8d3275067cd701dec77d506d"
+    },
+    {
+      "path": "images/skills/tier-3/shock.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/shock.svg",
+      "bytes": 4658,
+      "sha256": "8133be7da7e7bdabaf43f7620542d931cdac8725d22acfc307ead4ec6e988b1d"
+    },
+    {
+      "path": "images/skills/tier-3/sixthSense.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/sixthSense.svg",
+      "bytes": 3626,
+      "sha256": "1d35b09da98df356629ccbbef10ce360915fa8c800de944d0bb5f1720ecc5ded"
+    },
+    {
+      "path": "images/skills/tier-3/spy.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/spy.svg",
+      "bytes": 6050,
+      "sha256": "4d4920ba14c4d4e4233dcc08d4478c28f7bbe488b9f5cd477dba668f20d94764"
+    },
+    {
+      "path": "images/skills/tier-3/stickyHands.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/stickyHands.svg",
+      "bytes": 8771,
+      "sha256": "8af6df1bab07130248c7b84443281061e72fbdd63d834589634fffcdb531bee4"
+    },
+    {
+      "path": "images/skills/tier-3/survival.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/survival.svg",
+      "bytes": 5160,
+      "sha256": "20e829fed540ffc1f5d746f24b9dc8d54789024c92d63c2ea6fd6b6778d93128"
+    },
+    {
+      "path": "images/skills/tier-3/tamer.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/tamer.svg",
+      "bytes": 3560,
+      "sha256": "307ba94185aa8d018ee70157ca968e99be79ad871d1bf1add859ccd84afafbc2"
+    },
+    {
+      "path": "images/skills/tier-3/thief.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/thief.svg",
+      "bytes": 3893,
+      "sha256": "d6ea114985d5db63e8b3861b41218a56be7032bb52e92d991aad31e50440dd67"
+    },
+    {
+      "path": "images/skills/tier-3/toughenedSkin.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/toughenedSkin.svg",
+      "bytes": 7280,
+      "sha256": "af71ee40892115c567b5d7b8d62e8b0cb5932c3b61f5264fa8302d62c2d963ed"
+    },
+    {
+      "path": "images/skills/tier-3/tragicPotion.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/tragicPotion.svg",
+      "bytes": 3619,
+      "sha256": "63701d179e2a6c24dfee7fb2f65e73c1b48eeb6ef1ef01bb9478084dd2fbffa2"
+    },
+    {
+      "path": "images/skills/tier-3/treat.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/treat.svg",
+      "bytes": 2812,
+      "sha256": "c23557a3b576116640feca74ce5d7fddb4ab108784eb2c743b92d42eefed8e11"
+    },
+    {
+      "path": "images/skills/tier-3/untouchable.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/untouchable.svg",
+      "bytes": 5782,
+      "sha256": "942afd496e754dfce4e26ff845be360e786f284c688abb4aba6713f342f51583"
+    },
+    {
+      "path": "images/skills/tier-3/vampirism.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/vampirism.svg",
+      "bytes": 3346,
+      "sha256": "d4b97604ed07b991115ac672cb180a21580adcc5ae014d2977698d7da1f5d7e1"
+    },
+    {
+      "path": "images/skills/tier-3/vitality.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/vitality.svg",
+      "bytes": 3087,
+      "sha256": "8f6a08704049656f394a25e02f76c6a00e8371d3752df2ea053d3cea93ec2688"
+    },
+    {
+      "path": "images/skills/tier-3/weaponsMaster.svg",
+      "url": "https://brute.eternaltwin.org/images/skills/tier-3/weaponsMaster.svg",
+      "bytes": 3353,
+      "sha256": "b7d7f7e538d57f04673913efa4d5b61a08882e4c8df83cce1df02b7a81577576"
+    },
+    {
+      "path": "images/tournament/podium.svg",
+      "url": "https://brute.eternaltwin.org/images/tournament/podium.svg",
+      "bytes": 14977,
+      "sha256": "56548547c4f8598b8c4e11d608d662b7694465b948d466cb1d0e91613f3a30fe"
+    },
+    {
+      "path": "index.html",
+      "url": "https://brute.eternaltwin.org/index.html",
+      "bytes": 2646,
+      "sha256": "71ab0f31e9ebffaab44c0de8e08a600849b8f117e502de05b7d76771dbe68598"
+    },
+    {
+      "path": "manifest.json",
+      "url": "https://brute.eternaltwin.org/manifest.json",
+      "bytes": 506,
+      "sha256": "cbdce18fdfab46f1c694d3cd741f5a55ff4d7c8c7390f798e0968d45d904a366"
+    },
+    {
+      "path": "safari-pinned-tab.svg",
+      "url": "https://brute.eternaltwin.org/safari-pinned-tab.svg",
+      "bytes": 5857,
+      "sha256": "7c6e8389eb8440b12b021f3426f4d42b4fe9a1cb7cb6eca54193ce32a2bbb11c"
+    },
+    {
+      "path": "sfx/background.mp3",
+      "url": "https://brute.eternaltwin.org/sfx/background.mp3",
+      "bytes": 741465,
+      "sha256": "377a3c62ba09df4bed22f21f65001d78610d68370551eaf4a06200c867a3416a"
+    },
+    {
+      "path": "sfx/sfx.mp3",
+      "url": "https://brute.eternaltwin.org/sfx/sfx.mp3",
+      "bytes": 3617061,
+      "sha256": "3cf933c7b286d31b487149b6ee7c932c7791aac76f38fdadd0b79e8ff9def9cb"
+    }
+  ]
+}

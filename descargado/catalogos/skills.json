@@ -1,0 +1,776 @@
+{
+  "source": "brute.eternaltwin.org bundle enums (index-D6rFkhQ7.js)",
+  "skills": [
+    {
+      "id": 0,
+      "name": "herculeanStrength",
+      "iconsSvg": [
+        "images/skills/tier-1/herculeanStrength.svg",
+        "images/skills/tier-2/herculeanStrength.svg",
+        "images/skills/tier-3/herculeanStrength.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/herculeanStrength.png",
+        "tier-2/herculeanStrength.png",
+        "tier-3/herculeanStrength.png"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "felineAgility",
+      "iconsSvg": [
+        "images/skills/tier-1/felineAgility.svg",
+        "images/skills/tier-2/felineAgility.svg",
+        "images/skills/tier-3/felineAgility.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/felineAgility.png",
+        "tier-2/felineAgility.png",
+        "tier-3/felineAgility.png"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "lightningBolt",
+      "iconsSvg": [
+        "images/skills/tier-1/lightningBolt.svg",
+        "images/skills/tier-2/lightningBolt.svg",
+        "images/skills/tier-3/lightningBolt.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/lightningBolt.png",
+        "tier-2/lightningBolt.png",
+        "tier-3/lightningBolt.png"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "vitality",
+      "iconsSvg": [
+        "images/skills/tier-1/vitality.svg",
+        "images/skills/tier-2/vitality.svg",
+        "images/skills/tier-3/vitality.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/vitality.png",
+        "tier-2/vitality.png",
+        "tier-3/vitality.png"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "immortality",
+      "iconsSvg": [
+        "images/skills/tier-1/immortality.svg",
+        "images/skills/tier-2/immortality.svg",
+        "images/skills/tier-3/immortality.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/immortality.png",
+        "tier-2/immortality.png",
+        "tier-3/immortality.png"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "reconnaissance",
+      "iconsSvg": [
+        "images/skills/tier-1/reconnaissance.svg",
+        "images/skills/tier-2/reconnaissance.svg",
+        "images/skills/tier-3/reconnaissance.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/reconnaissance.png",
+        "tier-2/reconnaissance.png",
+        "tier-3/reconnaissance.png"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "weaponsMaster",
+      "iconsSvg": [
+        "images/skills/tier-1/weaponsMaster.svg",
+        "images/skills/tier-2/weaponsMaster.svg",
+        "images/skills/tier-3/weaponsMaster.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/weaponsMaster.png",
+        "tier-2/weaponsMaster.png",
+        "tier-3/weaponsMaster.png"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "martialArts",
+      "iconsSvg": [
+        "images/skills/tier-1/martialArts.svg",
+        "images/skills/tier-2/martialArts.svg",
+        "images/skills/tier-3/martialArts.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/martialArts.png",
+        "tier-2/martialArts.png",
+        "tier-3/martialArts.png"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "sixthSense",
+      "iconsSvg": [
+        "images/skills/tier-1/sixthSense.svg",
+        "images/skills/tier-2/sixthSense.svg",
+        "images/skills/tier-3/sixthSense.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/sixthSense.png",
+        "tier-2/sixthSense.png",
+        "tier-3/sixthSense.png"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "hostility",
+      "iconsSvg": [
+        "images/skills/tier-1/hostility.svg",
+        "images/skills/tier-2/hostility.svg",
+        "images/skills/tier-3/hostility.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/hostility.png",
+        "tier-2/hostility.png",
+        "tier-3/hostility.png"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "fistsOfFury",
+      "iconsSvg": [
+        "images/skills/tier-1/fistsOfFury.svg",
+        "images/skills/tier-2/fistsOfFury.svg",
+        "images/skills/tier-3/fistsOfFury.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/fistsOfFury.png",
+        "tier-2/fistsOfFury.png",
+        "tier-3/fistsOfFury.png"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "shield",
+      "iconsSvg": [
+        "images/skills/tier-1/shield.svg",
+        "images/skills/tier-2/shield.svg",
+        "images/skills/tier-3/shield.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/shield.png",
+        "tier-2/shield.png",
+        "tier-3/shield.png"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "armor",
+      "iconsSvg": [
+        "images/skills/tier-1/armor.svg",
+        "images/skills/tier-2/armor.svg",
+        "images/skills/tier-3/armor.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/armor.png",
+        "tier-2/armor.png",
+        "tier-3/armor.png"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "toughenedSkin",
+      "iconsSvg": [
+        "images/skills/tier-1/toughenedSkin.svg",
+        "images/skills/tier-2/toughenedSkin.svg",
+        "images/skills/tier-3/toughenedSkin.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/toughenedSkin.png",
+        "tier-2/toughenedSkin.png",
+        "tier-3/toughenedSkin.png"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "untouchable",
+      "iconsSvg": [
+        "images/skills/tier-1/untouchable.svg",
+        "images/skills/tier-2/untouchable.svg",
+        "images/skills/tier-3/untouchable.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/untouchable.png",
+        "tier-2/untouchable.png",
+        "tier-3/untouchable.png"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "sabotage",
+      "iconsSvg": [
+        "images/skills/tier-1/sabotage.svg",
+        "images/skills/tier-2/sabotage.svg",
+        "images/skills/tier-3/sabotage.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/sabotage.png",
+        "tier-2/sabotage.png",
+        "tier-3/sabotage.png"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "shock",
+      "iconsSvg": [
+        "images/skills/tier-1/shock.svg",
+        "images/skills/tier-2/shock.svg",
+        "images/skills/tier-3/shock.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/shock.png",
+        "tier-2/shock.png",
+        "tier-3/shock.png"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "bodybuilder",
+      "iconsSvg": [
+        "images/skills/tier-1/bodybuilder.svg",
+        "images/skills/tier-2/bodybuilder.svg",
+        "images/skills/tier-3/bodybuilder.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/bodybuilder.png",
+        "tier-2/bodybuilder.png",
+        "tier-3/bodybuilder.png"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "relentless",
+      "iconsSvg": [
+        "images/skills/tier-1/relentless.svg",
+        "images/skills/tier-2/relentless.svg",
+        "images/skills/tier-3/relentless.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/relentless.png",
+        "tier-2/relentless.png",
+        "tier-3/relentless.png"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "survival",
+      "iconsSvg": [
+        "images/skills/tier-1/survival.svg",
+        "images/skills/tier-2/survival.svg",
+        "images/skills/tier-3/survival.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/survival.png",
+        "tier-2/survival.png",
+        "tier-3/survival.png"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "leadSkeleton",
+      "iconsSvg": [
+        "images/skills/tier-1/leadSkeleton.svg",
+        "images/skills/tier-2/leadSkeleton.svg",
+        "images/skills/tier-3/leadSkeleton.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/leadSkeleton.png",
+        "tier-2/leadSkeleton.png",
+        "tier-3/leadSkeleton.png"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "balletShoes",
+      "iconsSvg": [
+        "images/skills/tier-1/balletShoes.svg",
+        "images/skills/tier-2/balletShoes.svg",
+        "images/skills/tier-3/balletShoes.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/balletShoes.png",
+        "tier-2/balletShoes.png",
+        "tier-3/balletShoes.png"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "determination",
+      "iconsSvg": [
+        "images/skills/tier-1/determination.svg",
+        "images/skills/tier-2/determination.svg",
+        "images/skills/tier-3/determination.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/determination.png",
+        "tier-2/determination.png",
+        "tier-3/determination.png"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "firstStrike",
+      "iconsSvg": [
+        "images/skills/tier-1/firstStrike.svg",
+        "images/skills/tier-2/firstStrike.svg",
+        "images/skills/tier-3/firstStrike.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/firstStrike.png",
+        "tier-2/firstStrike.png",
+        "tier-3/firstStrike.png"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "resistant",
+      "iconsSvg": [
+        "images/skills/tier-1/resistant.svg",
+        "images/skills/tier-2/resistant.svg",
+        "images/skills/tier-3/resistant.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/resistant.png",
+        "tier-2/resistant.png",
+        "tier-3/resistant.png"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "counterAttack",
+      "iconsSvg": [
+        "images/skills/tier-1/counterAttack.svg",
+        "images/skills/tier-2/counterAttack.svg",
+        "images/skills/tier-3/counterAttack.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/counterAttack.png",
+        "tier-2/counterAttack.png",
+        "tier-3/counterAttack.png"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "ironHead",
+      "iconsSvg": [
+        "images/skills/tier-1/ironHead.svg",
+        "images/skills/tier-2/ironHead.svg",
+        "images/skills/tier-3/ironHead.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/ironHead.png",
+        "tier-2/ironHead.png",
+        "tier-3/ironHead.png"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "thief",
+      "iconsSvg": [
+        "images/skills/tier-1/thief.svg",
+        "images/skills/tier-2/thief.svg",
+        "images/skills/tier-3/thief.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/thief.png",
+        "tier-2/thief.png",
+        "tier-3/thief.png"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "fierceBrute",
+      "iconsSvg": [
+        "images/skills/tier-1/fierceBrute.svg",
+        "images/skills/tier-2/fierceBrute.svg",
+        "images/skills/tier-3/fierceBrute.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/fierceBrute.png",
+        "tier-2/fierceBrute.png",
+        "tier-3/fierceBrute.png"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "tragicPotion",
+      "iconsSvg": [
+        "images/skills/tier-1/tragicPotion.svg",
+        "images/skills/tier-2/tragicPotion.svg",
+        "images/skills/tier-3/tragicPotion.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/tragicPotion.png",
+        "tier-2/tragicPotion.png",
+        "tier-3/tragicPotion.png"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "net",
+      "iconsSvg": [
+        "images/skills/tier-1/net.svg",
+        "images/skills/tier-2/net.svg",
+        "images/skills/tier-3/net.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/net.png",
+        "tier-2/net.png",
+        "tier-3/net.png"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "bomb",
+      "iconsSvg": [
+        "images/skills/tier-1/bomb.svg",
+        "images/skills/tier-2/bomb.svg",
+        "images/skills/tier-3/bomb.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/bomb.png",
+        "tier-2/bomb.png",
+        "tier-3/bomb.png"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "hammer",
+      "iconsSvg": [
+        "images/skills/tier-1/hammer.svg",
+        "images/skills/tier-2/hammer.svg",
+        "images/skills/tier-3/hammer.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/hammer.png",
+        "tier-2/hammer.png",
+        "tier-3/hammer.png"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "cryOfTheDamned",
+      "iconsSvg": [
+        "images/skills/tier-1/cryOfTheDamned.svg",
+        "images/skills/tier-2/cryOfTheDamned.svg",
+        "images/skills/tier-3/cryOfTheDamned.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/cryOfTheDamned.png",
+        "tier-2/cryOfTheDamned.png",
+        "tier-3/cryOfTheDamned.png"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "hypnosis",
+      "iconsSvg": [
+        "images/skills/tier-1/hypnosis.svg",
+        "images/skills/tier-2/hypnosis.svg",
+        "images/skills/tier-3/hypnosis.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/hypnosis.png",
+        "tier-2/hypnosis.png",
+        "tier-3/hypnosis.png"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "flashFlood",
+      "iconsSvg": [
+        "images/skills/tier-1/flashFlood.svg",
+        "images/skills/tier-2/flashFlood.svg",
+        "images/skills/tier-3/flashFlood.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/flashFlood.png",
+        "tier-2/flashFlood.png",
+        "tier-3/flashFlood.png"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "tamer",
+      "iconsSvg": [
+        "images/skills/tier-1/tamer.svg",
+        "images/skills/tier-2/tamer.svg",
+        "images/skills/tier-3/tamer.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/tamer.png",
+        "tier-2/tamer.png",
+        "tier-3/tamer.png"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "regeneration",
+      "iconsSvg": [
+        "images/skills/tier-1/regeneration.svg",
+        "images/skills/tier-2/regeneration.svg",
+        "images/skills/tier-3/regeneration.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/regeneration.png",
+        "tier-2/regeneration.png",
+        "tier-3/regeneration.png"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "chef",
+      "iconsSvg": [
+        "images/skills/tier-1/chef.svg",
+        "images/skills/tier-2/chef.svg",
+        "images/skills/tier-3/chef.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/chef.png",
+        "tier-2/chef.png",
+        "tier-3/chef.png"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "spy",
+      "iconsSvg": [
+        "images/skills/tier-1/spy.svg",
+        "images/skills/tier-2/spy.svg",
+        "images/skills/tier-3/spy.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/spy.png",
+        "tier-2/spy.png",
+        "tier-3/spy.png"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "saboteur",
+      "iconsSvg": [
+        "images/skills/tier-1/saboteur.svg",
+        "images/skills/tier-2/saboteur.svg",
+        "images/skills/tier-3/saboteur.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/saboteur.png",
+        "tier-2/saboteur.png",
+        "tier-3/saboteur.png"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "backup",
+      "iconsSvg": [
+        "images/skills/tier-1/backup.svg",
+        "images/skills/tier-2/backup.svg",
+        "images/skills/tier-3/backup.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/backup.png",
+        "tier-2/backup.png",
+        "tier-3/backup.png"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "hideaway",
+      "iconsSvg": [
+        "images/skills/tier-1/hideaway.svg",
+        "images/skills/tier-2/hideaway.svg",
+        "images/skills/tier-3/hideaway.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/hideaway.png",
+        "tier-2/hideaway.png",
+        "tier-3/hideaway.png"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "monk",
+      "iconsSvg": [
+        "images/skills/tier-1/monk.svg",
+        "images/skills/tier-2/monk.svg",
+        "images/skills/tier-3/monk.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/monk.png",
+        "tier-2/monk.png",
+        "tier-3/monk.png"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "vampirism",
+      "iconsSvg": [
+        "images/skills/tier-1/vampirism.svg",
+        "images/skills/tier-2/vampirism.svg",
+        "images/skills/tier-3/vampirism.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/vampirism.png",
+        "tier-2/vampirism.png",
+        "tier-3/vampirism.png"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "chaining",
+      "iconsSvg": [
+        "images/skills/tier-1/chaining.svg",
+        "images/skills/tier-2/chaining.svg",
+        "images/skills/tier-3/chaining.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/chaining.png",
+        "tier-2/chaining.png",
+        "tier-3/chaining.png"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "haste",
+      "iconsSvg": [
+        "images/skills/tier-1/haste.svg",
+        "images/skills/tier-2/haste.svg",
+        "images/skills/tier-3/haste.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/haste.png",
+        "tier-2/haste.png",
+        "tier-3/haste.png"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "treat",
+      "iconsSvg": [
+        "images/skills/tier-1/treat.svg",
+        "images/skills/tier-2/treat.svg",
+        "images/skills/tier-3/treat.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/treat.png",
+        "tier-2/treat.png",
+        "tier-3/treat.png"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "repulse",
+      "iconsSvg": [
+        "images/skills/tier-1/repulse.svg",
+        "images/skills/tier-2/repulse.svg",
+        "images/skills/tier-3/repulse.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/repulse.png",
+        "tier-2/repulse.png",
+        "tier-3/repulse.png"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "fastMetabolism",
+      "iconsSvg": [
+        "images/skills/tier-1/fastMetabolism.svg",
+        "images/skills/tier-2/fastMetabolism.svg",
+        "images/skills/tier-3/fastMetabolism.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/fastMetabolism.png",
+        "tier-2/fastMetabolism.png",
+        "tier-3/fastMetabolism.png"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "mimic",
+      "iconsSvg": [
+        "images/skills/tier-1/mimic.svg",
+        "images/skills/tier-2/mimic.svg",
+        "images/skills/tier-3/mimic.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/mimic.png",
+        "tier-2/mimic.png",
+        "tier-3/mimic.png"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "stickyHands",
+      "iconsSvg": [
+        "images/skills/tier-1/stickyHands.svg",
+        "images/skills/tier-2/stickyHands.svg",
+        "images/skills/tier-3/stickyHands.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/stickyHands.png",
+        "tier-2/stickyHands.png",
+        "tier-3/stickyHands.png"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "deity",
+      "iconsSvg": [
+        "images/skills/tier-1/deity.svg",
+        "images/skills/tier-2/deity.svg",
+        "images/skills/tier-3/deity.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/deity.png",
+        "tier-2/deity.png",
+        "tier-3/deity.png"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "rewind",
+      "iconsSvg": [
+        "images/skills/tier-1/rewind.svg",
+        "images/skills/tier-2/rewind.svg",
+        "images/skills/tier-3/rewind.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/rewind.png",
+        "tier-2/rewind.png",
+        "tier-3/rewind.png"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "reload",
+      "iconsSvg": [
+        "images/skills/tier-1/reload.svg",
+        "images/skills/tier-2/reload.svg",
+        "images/skills/tier-3/reload.svg"
+      ],
+      "atlasSkillsPng": [
+        "tier-1/reload.png",
+        "tier-2/reload.png",
+        "tier-3/reload.png"
+      ]
+    }
+  ],
+  "count": 55
+}

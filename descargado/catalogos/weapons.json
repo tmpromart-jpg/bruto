@@ -1,0 +1,291 @@
+{
+  "source": "brute.eternaltwin.org bundle enums (index-D6rFkhQ7.js)",
+  "weapons": [
+    {
+      "id": 0,
+      "name": "fan",
+      "order": 1,
+      "iconCells": "images/game/resources/misc/weapons/fan.png",
+      "atlas": {
+        "misc.png": "fan.png",
+        "weapons/": "weapons/fan.png",
+        "broken": "broken-weapons/fan.png"
+      }
+    },
+    {
+      "id": 1,
+      "name": "keyboard",
+      "order": 2,
+      "iconCells": "images/game/resources/misc/weapons/keyboard.png",
+      "atlas": {
+        "misc.png": "keyboard.png",
+        "weapons/": "weapons/keyboard.png",
+        "broken": "broken-weapons/keyboard.png"
+      }
+    },
+    {
+      "id": 2,
+      "name": "knife",
+      "order": 3,
+      "iconCells": "images/game/resources/misc/weapons/knife.png",
+      "atlas": {
+        "misc.png": "knife.png",
+        "weapons/": "weapons/knife.png",
+        "broken": "broken-weapons/knife.png"
+      }
+    },
+    {
+      "id": 3,
+      "name": "leek",
+      "order": 4,
+      "iconCells": "images/game/resources/misc/weapons/leek.png",
+      "atlas": {
+        "misc.png": "leek.png",
+        "weapons/": "weapons/leek.png",
+        "broken": "broken-weapons/leek.png"
+      }
+    },
+    {
+      "id": 4,
+      "name": "mug",
+      "order": 5,
+      "iconCells": "images/game/resources/misc/weapons/mug.png",
+      "atlas": {
+        "misc.png": "mug.png",
+        "weapons/": "weapons/mug.png",
+        "broken": "broken-weapons/mug.png"
+      }
+    },
+    {
+      "id": 5,
+      "name": "sai",
+      "order": 6,
+      "iconCells": "images/game/resources/misc/weapons/sai.png",
+      "atlas": {
+        "misc.png": "sai.png",
+        "weapons/": "weapons/sai.png",
+        "broken": "broken-weapons/sai.png"
+      }
+    },
+    {
+      "id": 6,
+      "name": "racquet",
+      "order": 7,
+      "iconCells": "images/game/resources/misc/weapons/racquet.png",
+      "atlas": {
+        "misc.png": "racquet.png",
+        "weapons/": "weapons/racquet.png",
+        "broken": "broken-weapons/racquet.png"
+      }
+    },
+    {
+      "id": 7,
+      "name": "axe",
+      "order": 8,
+      "iconCells": "images/game/resources/misc/weapons/axe.png",
+      "atlas": {
+        "misc.png": "axe.png",
+        "weapons/": "weapons/axe.png",
+        "broken": "broken-weapons/axe.png"
+      }
+    },
+    {
+      "id": 8,
+      "name": "bumps",
+      "order": 9,
+      "iconCells": "images/game/resources/misc/weapons/bumps.png",
+      "atlas": {
+        "misc.png": "bumps.png",
+        "weapons/": "weapons/bumps.png",
+        "broken": "broken-weapons/bumps.png"
+      }
+    },
+    {
+      "id": 9,
+      "name": "flail",
+      "order": 10,
+      "iconCells": "images/game/resources/misc/weapons/flail.png",
+      "atlas": {
+        "misc.png": "flail.png",
+        "weapons/": "weapons/flail.png",
+        "broken": "broken-weapons/flail.png"
+      }
+    },
+    {
+      "id": 10,
+      "name": "fryingPan",
+      "order": 11,
+      "iconCells": "images/game/resources/misc/weapons/fryingPan.png",
+      "atlas": {
+        "misc.png": "fryingPan.png",
+        "weapons/": "weapons/fryingPan.png",
+        "broken": "broken-weapons/fryingPan.png"
+      }
+    },
+    {
+      "id": 11,
+      "name": "hatchet",
+      "order": 12,
+      "iconCells": "images/game/resources/misc/weapons/hatchet.png",
+      "atlas": {
+        "misc.png": "hatchet.png",
+        "weapons/": "weapons/hatchet.png",
+        "broken": "broken-weapons/hatchet.png"
+      }
+    },
+    {
+      "id": 12,
+      "name": "mammothBone",
+      "order": 13,
+      "iconCells": "images/game/resources/misc/weapons/mammothBone.png",
+      "atlas": {
+        "misc.png": "mammothBone.png",
+        "weapons/": "weapons/mammothBone.png",
+        "broken": "broken-weapons/mammothBone.png"
+      }
+    },
+    {
+      "id": 13,
+      "name": "morningStar",
+      "order": 14,
+      "iconCells": "images/game/resources/misc/weapons/morningStar.png",
+      "atlas": {
+        "misc.png": "morningStar.png",
+        "weapons/": "weapons/morningStar.png",
+        "broken": "broken-weapons/morningStar.png"
+      }
+    },
+    {
+      "id": 14,
+      "name": "trombone",
+      "order": 15,
+      "iconCells": "images/game/resources/misc/weapons/trombone.png",
+      "atlas": {
+        "misc.png": "trombone.png",
+        "weapons/": "weapons/trombone.png",
+        "broken": "broken-weapons/trombone.png"
+      }
+    },
+    {
+      "id": 15,
+      "name": "baton",
+      "order": 16,
+      "iconCells": "images/game/resources/misc/weapons/baton.png",
+      "atlas": {
+        "misc.png": "baton.png",
+        "weapons/": "weapons/baton.png",
+        "broken": "broken-weapons/baton.png"
+      }
+    },
+    {
+      "id": 16,
+      "name": "halbard",
+      "order": 17,
+      "iconCells": "images/game/resources/misc/weapons/halbard.png",
+      "atlas": {
+        "misc.png": "halbard.png",
+        "weapons/": "weapons/halbard.png",
+        "broken": "broken-weapons/halbard.png"
+      }
+    },
+    {
+      "id": 17,
+      "name": "lance",
+      "order": 18,
+      "iconCells": "images/game/resources/misc/weapons/lance.png",
+      "atlas": {
+        "misc.png": "lance.png",
+        "weapons/": "weapons/lance.png",
+        "broken": "broken-weapons/lance.png"
+      }
+    },
+    {
+      "id": 18,
+      "name": "trident",
+      "order": 19,
+      "iconCells": "images/game/resources/misc/weapons/trident.png",
+      "atlas": {
+        "misc.png": "trident.png",
+        "weapons/": "weapons/trident.png",
+        "broken": "broken-weapons/trident.png"
+      }
+    },
+    {
+      "id": 19,
+      "name": "whip",
+      "order": 20,
+      "iconCells": "images/game/resources/misc/weapons/whip.png",
+      "atlas": {
+        "misc.png": "whip.png",
+        "weapons/": "weapons/whip.png",
+        "broken": "broken-weapons/whip.png"
+      }
+    },
+    {
+      "id": 20,
+      "name": "noodleBowl",
+      "order": 21,
+      "iconCells": "images/game/resources/misc/weapons/noodleBowl.png",
+      "atlas": {
+        "misc.png": "noodleBowl.png",
+        "weapons/": "weapons/noodleBowl.png",
+        "broken": "broken-weapons/noodleBowl.png"
+      }
+    },
+    {
+      "id": 21,
+      "name": "piopio",
+      "order": 22,
+      "iconCells": "images/game/resources/misc/weapons/piopio.png",
+      "atlas": {
+        "misc.png": "piopio.png",
+        "weapons/": "weapons/piopio.png",
+        "broken": "broken-weapons/piopio.png"
+      }
+    },
+    {
+      "id": 22,
+      "name": "shuriken",
+      "order": 23,
+      "iconCells": "images/game/resources/misc/weapons/shuriken.png",
+      "atlas": {
+        "misc.png": "shuriken.png",
+        "weapons/": "weapons/shuriken.png",
+        "broken": "broken-weapons/shuriken.png"
+      }
+    },
+    {
+      "id": 23,
+      "name": "broadsword",
+      "order": 24,
+      "iconCells": "images/game/resources/misc/weapons/broadsword.png",
+      "atlas": {
+        "misc.png": "broadsword.png",
+        "weapons/": "weapons/broadsword.png",
+        "broken": "broken-weapons/broadsword.png"
+      }
+    },
+    {
+      "id": 24,
+      "name": "scimitar",
+      "order": 25,
+      "iconCells": "images/game/resources/misc/weapons/scimitar.png",
+      "atlas": {
+        "misc.png": "scimitar.png",
+        "weapons/": "weapons/scimitar.png",
+        "broken": "broken-weapons/scimitar.png"
+      }
+    },
+    {
+      "id": 25,
+      "name": "sword",
+      "order": 26,
+      "iconCells": "images/game/resources/misc/weapons/sword.png",
+      "atlas": {
+        "misc.png": "sword.png",
+        "weapons/": "weapons/sword.png",
+        "broken": "broken-weapons/sword.png"
+      }
+    }
+  ]
+}
